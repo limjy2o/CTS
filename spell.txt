@@ -1,0 +1,231 @@
+flash / flesh / flush / blush / clash	flash			3-03
+flash / flesh / flush / blush / clash	flesh			3-06
+flash / flesh / flush / blush / clash	flush			4-22
+flash / flesh / flush / blush / clash	blush			5-03
+flash / flesh / flush / blush / clash	clash			4-16
+bush / dash / hush / rush	bush			3-17
+bush / dash / hush / rush	dash			3-20
+bush / dash / hush / rush	hush			4-23
+bush / dash / hush / rush	rush			3-13
+crash / crush	crash			3-15
+crash / crush	crush			4-16
+mission / missionary / emission / permission / admission / commission / submission / transmission	mission			3-03
+mission / missionary / emission / permission / admission / commission / submission / transmission	missionary			5-14
+mission / missionary / emission / permission / admission / commission / submission / transmission	emission			5-25
+mission / missionary / emission / permission / admission / commission / submission / transmission	permission			3-02
+mission / missionary / emission / permission / admission / commission / submission / transmission	admission			4-10
+mission / missionary / emission / permission / admission / commission / submission / transmission	commission			5-01
+mission / missionary / emission / permission / admission / commission / submission / transmission	submission			5-02
+mission / missionary / emission / permission / admission / commission / submission / transmission	transmission			5-16
+cough / dough / rough / roughly / tough	cough			3-03
+cough / dough / rough / roughly / tough	dough			5-17
+cough / dough / rough / roughly / tough	rough			3-10
+cough / dough / rough / roughly / tough	roughly			3-10
+cough / dough / rough / roughly / tough	tough			3-01
+elect / election / elective / erect / erection	elect			3-04
+elect / election / elective / erect / erection	election			3-04
+elect / election / elective / erect / erection	elective			3-04
+elect / election / elective / erect / erection	erect			5-07
+elect / election / elective / erect / erection	erection			5-07
+desert / dessert	desert			cross the desert
+desert / dessert	dessert	n	甜點	eat dessert
+alley / ally / rally / alliance	alley			3-07
+alley / ally / rally / alliance	ally			5-07
+alley / ally / rally / alliance	rally			5-06
+alley / ally / rally / alliance	alliance			5-07
+inferior / superior / interior / exterior	inferior			3-09
+inferior / superior / interior / exterior	superior			3-09
+inferior / superior / interior / exterior	interior			5-02
+inferior / superior / interior / exterior	exterior			5-02
+eternal / external	eternal			5-06
+eternal / external	external			5-23
+scatter / flatter / shatter	scatter			3-12
+scatter / flatter / shatter	flatter			4-22
+scatter / flatter / shatter	shatter			5-09
+bucket / rocket / socket	bucket			3-13
+bucket / rocket / socket	rocket			3-06
+bucket / rocket / socket	socket			4-20
+bore / bare / fare / barn / quarrel / barrel / barren / barrier / carrier	bore			3-13
+bore / bare / fare / barn / quarrel / barrel / barren / barrier / carrier	bare			3-14
+bore / bare / fare / barn / quarrel / barrel / barren / barrier / carrier	fare			3-22
+bore / bare / fare / barn / quarrel / barrel / barren / barrier / carrier	barn			3-14
+bore / bare / fare / barn / quarrel / barrel / barren / barrier / carrier	quarrel			4-07
+bore / bare / fare / barn / quarrel / barrel / barren / barrier / carrier	barrel			3-13
+bore / bare / fare / barn / quarrel / barrel / barren / barrier / carrier	barren			5-02
+bore / bare / fare / barn / quarrel / barrel / barren / barrier / carrier	barrier			4-14
+bore / bare / fare / barn / quarrel / barrel / barren / barrier / carrier	carrier			4-15
+deck / dock	deck			3-14
+deck / dock	dock			3-11
+fade / fare / fame / fate	fade			3-14
+fade / fare / fame / fate	fare			3-22
+fade / fare / fame / fate	fame			4-17
+fade / fare / fame / fate	fate	n	命運	補充
+leap / leak / lean / heap / heal	leap			3-14
+leap / leak / lean / heap / heal	leak			3-24
+leap / leak / lean / heap / heal	lean			4-07
+leap / leak / lean / heap / heal	heap			3-20
+leap / leak / lean / heap / heal	heal			3-20
+brunch / bunch / punch	brunch			3-14
+brunch / bunch / punch	bunch			3-17
+brunch / bunch / punch	punch			3-17
+grin / grip / grim / trim / grill / drill / drip	grin			3-15
+grin / grip / grim / trim / grill / drill / drip	grip			5-05
+grin / grip / grim / trim / grill / drill / drip	grim			5-14
+grin / grip / grim / trim / grill / drill / drip	trim			5-15
+grin / grip / grim / trim / grill / drill / drip	grill			5-20
+grin / grip / grim / trim / grill / drill / drip	drill			4-19
+grin / grip / grim / trim / grill / drill / drip	drip			3-13
+beam / bead	beam			3-16
+beam / bead	bead			3-15
+humor / rumor / tumor	humor			3-17
+humor / rumor / tumor	rumor			3-19
+humor / rumor / tumor	tumor			5-14
+fold / bold / bald	fold			3-17
+fold / bold / bald	bold			3-18
+fold / bold / bald	bald			4-21
+fond / fund / bond / bound / boundary / boundless	fond			3-19
+fond / fund / bond / bound / boundary / boundless	fund			3-03
+fond / fund / bond / bound / boundary / boundless	bond			4-05
+fond / fund / bond / bound / boundary / boundless	bound			5-06
+fond / fund / bond / bound / boundary / boundless	boundary			5-06
+fond / fund / bond / bound / boundary / boundless	boundless			5-06
+pitch / pitcher / witch / ditch	pitch			3-18
+pitch / pitcher / witch / ditch	pitcher			5-15
+pitch / pitcher / witch / ditch	witch			4-21
+pitch / pitcher / witch / ditch	ditch			3-21
+hatch / patch / batch	hatch			3-24
+hatch / patch / batch	patch			5-08
+hatch / patch / batch	batch			5-09
+gamble / tumble / stumble / mumble / marble / bundle	gamble			3-19
+gamble / tumble / stumble / mumble / marble / bundle	tumble			4-23
+gamble / tumble / stumble / mumble / marble / bundle	stumble			5-07
+gamble / tumble / stumble / mumble / marble / bundle	mumble			5-09
+gamble / tumble / stumble / mumble / marble / bundle	marble			3-15
+gamble / tumble / stumble / mumble / marble / bundle	bundle			3-17
+assume / resume	assume			3-10
+assume / resume	resume			5-03
+council / counsel / congress	council			city council
+council / counsel / congress	counsel			legal counsel
+council / counsel / congress	congress			4-02
+compose / composer / composition / comprise / component / competent / competence	compose			4-06
+compose / composer / composition / comprise / component / competent / competence	composer			4-06
+compose / composer / composition / comprise / component / competent / competence	composition			4-06
+compose / composer / composition / comprise / component / competent / competence	comprise			5-09
+compose / composer / composition / comprise / component / competent / competence	component			5-04
+compose / composer / composition / comprise / component / competent / competence	competent			5-10
+compose / composer / composition / comprise / component / competent / competence	competence			5-10
+complicate / complicated / compliment / complication / complain / compliance / complaint	complicate			4-10
+complicate / complicated / compliment / complication / complain / compliance / complaint	complicated			4-10
+complicate / complicated / compliment / complication / complain / compliance / complaint	compliment			5-19
+complicate / complicated / compliment / complication / complain / compliance / complaint	complication			5-14
+complicate / complicated / compliment / complication / complain / compliance / complaint	complain			3-15
+complicate / complicated / compliment / complication / complain / compliance / complaint	compliance			5-24
+complicate / complicated / compliment / complication / complain / compliance / complaint	complaint			3-15
+yawn / lawn / dawn	yawn			4-12
+yawn / lawn / dawn	lawn			3-15
+yawn / lawn / dawn	dawn			3-12
+chew / chin	chew			4-13
+chew / chin	chin			3-15
+access / excess / assess	access			access to
+access / excess / assess	excess	n	過量、超額	in excess of
+access / excess / assess	assess			5-12
+respectable / respectful / respective	respectable			4-14
+respectable / respectful / respective	respectful			4-14
+respectable / respectful / respective	respective	a	各自的	補充
+carve / crave / curve	carve			carve a statue
+carve / crave / curve	crave	v	渴望、非常想要	crave attention
+carve / crave / curve	curve			4-10
+adapt / adopt	adapt			adapt to
+adapt / adopt	adopt			adopt a plan/child
+boast / boost / blast	boast			4-16
+boast / boost / blast	boost			5-03
+boast / boost / blast	blast			5-12
+curse / cruise / bruise	curse			4-16
+curse / cruise / bruise	cruise			5-19
+curse / cruise / bruise	bruise			5-12
+cane / crane / cone / canoe / curve	cane			4-21
+cane / crane / cone / canoe / curve	crane			3-12
+cane / crane / cone / canoe / curve	cone			3-09
+cane / crane / cone / canoe / curve	canoe			4-23
+cane / crane / cone / canoe / curve	curve			4-10
+idle / idol / idiot / idiom / ideology	idle			4-19
+idle / idol / idiot / idiom / ideology	idol			4-19
+idle / idol / idiot / idiom / ideology	idiot			5-20
+idle / idol / idiot / idiom / ideology	idiom			4-22
+idle / idol / idiot / idiom / ideology	ideology			5-24
+creep / creek / cheek	creep			4-22
+creep / creek / cheek	creek			5-14
+creep / creek / cheek	cheek			3-15
+avenge / revenge / avenue / revenue / venue	avenge			4-23
+avenge / revenge / avenue / revenue / venue	revenge			4-23
+avenge / revenge / avenue / revenue / venue	avenue			3-07
+avenge / revenge / avenue / revenue / venue	revenue			5-06
+avenge / revenge / avenue / revenue / venue	venue			5-22
+personal / personnel	personal	a	個人的	personal opinion
+personal / personnel	personnel			personnel department
+lump / bump / pump / dump / damp / dumb	lump			5-04
+lump / bump / pump / dump / damp / dumb	bump			3-21
+lump / bump / pump / dump / damp / dumb	pump			3-11
+lump / bump / pump / dump / damp / dumb	dump			3-21
+lump / bump / pump / dump / damp / dumb	damp			4-17
+lump / bump / pump / dump / damp / dumb	dumb			3-11
+ethic / ethics / ethnic / ethical	ethic			5-07
+ethic / ethics / ethnic / ethical	ethics			5-07
+ethic / ethics / ethnic / ethical	ethnic			4-24
+ethic / ethics / ethnic / ethical	ethical			5-07
+spectator / spectacle / spectrum / speculate	spectator			5-09
+spectator / spectacle / spectrum / speculate	spectacle	n	壯觀景象、公開展示	補充
+spectator / spectacle / spectrum / speculate	spectrum			5-13
+spectator / spectacle / spectrum / speculate	speculate			5-18
+dedicate / delicate / delicacy / delegate / delegation	dedicate			5-10
+dedicate / delicate / delicacy / delegate / delegation	delicate			4-11
+dedicate / delicate / delicacy / delegate / delegation	delicacy			4-11
+dedicate / delicate / delicacy / delegate / delegation	delegate			5-14
+dedicate / delicate / delicacy / delegate / delegation	delegation			5-14
+solo / sole / solar / solid / solely	solo			5-11
+solo / sole / solar / solid / solely	sole			5-11
+solo / sole / solar / solid / solely	solar			4-20
+solo / sole / solar / solid / solely	solid			3-05
+solo / sole / solar / solid / solely	solely			5-11
+subtle / subtitle	subtle			5-12
+subtle / subtitle	subtitle	n	字幕、副標題（與subtle只有部分字母相似、意思無關）	補充
+immense / immune	immense			5-13
+immense / immune	immune			5-20
+glee / flee / flea / plea / plead / fleet	glee			5-13
+glee / flee / flea / plea / plead / fleet	flee			4-08
+glee / flee / flea / plea / plead / fleet	flea			4-21
+glee / flee / flea / plea / plead / fleet	plea			5-07
+glee / flee / flea / plea / plead / fleet	plead			5-07
+glee / flee / flea / plea / plead / fleet	fleet			5-16
+exploit / explicit / extinct / extinction	exploit			5-14
+exploit / explicit / extinct / extinction	explicit			5-13
+exploit / explicit / extinct / extinction	extinct			5-20
+exploit / explicit / extinct / extinction	extinction			5-20
+foster / poster / monster / lobster / masterpiece	foster			5-16
+foster / poster / monster / lobster / masterpiece	poster			3-24
+foster / poster / monster / lobster / masterpiece	monster			3-21
+foster / poster / monster / lobster / masterpiece	lobster			4-23
+foster / poster / monster / lobster / masterpiece	masterpiece			5-24
+boom / bloom / broom	boom			5-18
+boom / bloom / broom	bloom			4-19
+boom / bloom / broom	broom			4-18
+boot / bolt	boot			3-15
+boot / bolt	bolt			5-18
+strap / strip / stripe	strap			5-19
+strap / strip / stripe	strip			3-12
+strap / strip / stripe	stripe			4-23
+complement / compliment	complement	v	補足、使相得益彰	complement each other
+complement / compliment	compliment			pay a compliment
+arouse / arise	arouse			5-23
+arouse / arise	arise			4-03
+gasp / grasp / grip	gasp			5-23
+gasp / grasp / grip	grasp			3-12
+gasp / grasp / grip	grip			5-05
+vacuum / vacancy / vacant / vague	vacuum			5-25
+vacuum / vacancy / vacant / vague	vacancy			4-21
+vacuum / vacancy / vacant / vague	vacant			3-07
+vacuum / vacancy / vacant / vague	vague			5-05
+valid / viable	valid			5-12
+valid / viable	viable			5-12
+principal / principle	principal	n&a	校長&主要的	school principal
+principal / principle	principle	n	原則	basic principle

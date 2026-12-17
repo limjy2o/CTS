@@ -1,0 +1,237 @@
+con- / com-	@欄名	con-	com-	
+con- / com-	@關鍵字		con- / com- 常見字首群：先按外形集中，再按真正字族拆分	
+con- / com-	conceal			
+con- / com-	concede			
+con- / com-	conceive			
+con- / com-	concept			
+con- / com-	conception			
+con- / com-	concentrate			
+con- / com-	concentration			
+con- / com-	conclude	v	下結論、結束	
+con- / com-	conclusion			
+con- / com-	conclusive	a	確定性的、令人信服的	
+con- / com-	consequent			
+con- / com-	consequence			
+con- / com-	consequently			
+con- / com-	consist			
+con- / com-	consistent			
+con- / com-	consistently	adv	一貫地、持續一致地	
+con- / com-	constant			
+con- / com-	constantly	adv	不斷地	
+con- / com-	conform			
+con- / com-	conformity	n	遵從、一致	
+con- / com-	confront			
+con- / com-	confrontation			
+con- / com-	confess			
+con- / com-	confession			
+con- / com-	confide	v	吐露秘密、信賴	
+con- / com-	confidence			
+con- / com-	confident	a	有信心的	
+con- / com-	confidential			
+con- / com-	confine			
+con- / com-	confined	a	受限制的、狹小的	
+con- / com-	confinement	n	限制、禁閉	
+con- / com-	confirm			
+con- / com-	confirmation	n	證實、確認	
+con- / com-	confuse			
+con- / com-	confusion			
+con- / com-	confusing	a	令人困惑的	
+con- / com-	conscious			
+con- / com-	conscience			
+con- / com-	consciousness			
+con- / com-	consent			
+con- / com-	consensus			
+con- / com-	conserve	v	保護、節約	
+con- / com-	conservation			
+con- / com-	construct			
+con- / com-	construction			
+con- / com-	constructive			
+con- / com-	constrain	v	限制、約束	
+con- / com-	constraint			
+con- / com-	contribute			
+con- / com-	contribution			
+con- / com-	contributor	n	貢獻者、投稿者	
+con- / com-	consume			
+con- / com-	consumer			
+con- / com-	consumption			
+con- / com-	compel			
+con- / com-	compelling	a	令人信服的、引人注目的	
+con- / com-	compensate			
+con- / com-	compensation			
+con- / com-	compete			
+con- / com-	competition			
+con- / com-	competitive			
+con- / com-	competitor			
+con- / com-	competence			
+con- / com-	competent			
+con- / com-	complement	n&v	補充&使相得益彰	
+con- / com-	compliment			
+con- / com-	complementary	a	互補的	
+con- / com-	complimentary	a	稱讚的、免費贈送的	
+con- / com-	comply			
+con- / com-	compliance			
+con- / com-	comply with	phr	遵守（規定、要求）	
+con- / com-	compose			
+con- / com-	composer			
+con- / com-	composition			
+con- / com-	composite	a&n	合成的&合成物	
+con- / com-	comprise			
+con- / com-	comprehensive	a	全面的、綜合的	
+con- / com-	comprehend			
+con- / com-	comprehension			
+con- / com-	compromise			
+con- / com-	commit			
+con- / com-	commitment			
+con- / com-	committed			
+con- / com-	commission			
+con- / com-	committee			
+con- / com-	commodity			
+con- / com-	communicate			
+con- / com-	communication			
+con- / com-	community			
+con- / com-	communal	a	公共的、社區的	
+con- / com-	commute			
+con- / com-	commuter			
+con- / com-	combine	v	結合、混合	
+con- / com-	combination			
+con- / com-	combined	a	合併的、聯合的	
+con- / com-	combat			
+con- / com-	combatant	n	參戰者	
+con- / com-	command	n&v	命令&指揮、掌握	
+con- / com-	commander			
+con- / com-	commanding	a	指揮的、居高臨下的	
+con- / com-	comment			
+con- / com-	commentary			
+con- / com-	commentator			
+con- / com-	commerce			
+con- / com-	commercial	a&n	商業的&廣告	
+con- / com-	commercialize	v	使商業化	
+con- / com-	compact			
+con- / com-	companion			
+con- / com-	accompany			
+con- / com-	accompaniment	n	伴奏、伴隨物	
+con- / com-	accomplish			
+con- / com-	accomplishment			
+con- / com-	accommodate			
+con- / com-	accommodation			
+con- / com-	@對照	conceal	compel	
+con- / com-	@對照	concede	compete	
+con- / com-	@對照	conceive	combine	
+con- / com-	@對照	concept	compact	
+con- / com-	@對照	conception	composition	
+con- / com-	@對照	concentrate	compensate	
+con- / com-	@對照	concentration	compensation	
+con- / com-	@對照	conclude	comprehend	
+con- / com-	@對照	conclusion	comprehension	
+con- / com-	@對照	conclusive	comprehensive	
+con- / com-	@對照	consequent	competent	
+con- / com-	@對照	consequence	competence	
+con- / com-	@對照	consequently	complementary	
+con- / com-	@對照	consist	composite	
+con- / com-	@對照	consistent	commitment	
+con- / com-	@對照	consistently	complimentary	
+con- / com-	@對照	constant	combatant	
+con- / com-	@對照	constantly	accompany	
+con- / com-	@對照	conform	comply	
+con- / com-	@對照	conformity	commodity	
+con- / com-	@對照	confront	combat	
+con- / com-	@對照	confrontation	accommodation	
+con- / com-	@對照	confess	commit	
+con- / com-	@對照	confession	commission	
+con- / com-	@對照	confide	comprise	
+con- / com-	@對照	confidence	compliance	
+con- / com-	@對照	confident	compliment	
+con- / com-	@對照	confidential	commercial	
+con- / com-	@對照	confine	command	
+con- / com-	@對照	confined	combined	
+con- / com-	@對照	confinement	complement	
+con- / com-	@對照	confirm	compromise	
+con- / com-	@對照	confirmation	combination	
+con- / com-	@對照	confuse	compose	
+con- / com-	@對照	confusion	companion	
+con- / com-	@對照	confusing	compelling	
+con- / com-	@對照	conscious	composer	
+con- / com-	@對照	conscience	commerce	
+con- / com-	@對照	consciousness	commentator	
+con- / com-	@對照	consent	comment	
+con- / com-	@對照	consensus	commentary	
+con- / com-	@對照	conserve	commute	
+con- / com-	@對照	conservation	commuter	
+con- / com-	@對照	construct	communal	
+con- / com-	@對照	construction	community	
+con- / com-	@對照	constructive	competitive	
+con- / com-	@對照	constrain	comply with	
+con- / com-	@對照	constraint	accompaniment	
+con- / com-	@對照	contribute	communicate	
+con- / com-	@對照	contribution	competition	
+con- / com-	@對照	contributor	competitor	
+con- / com-	@對照	consume	commander	
+con- / com-	@對照	consumer	committee	
+con- / com-	@對照	consumption	communication	
+con- / com-	@對照		committed	
+con- / com-	@對照		commanding	
+con- / com-	@對照		commercialize	
+con- / com-	@對照		accomplish	
+con- / com-	@對照		accomplishment	
+con- / com-	@對照		accommodate	
+sub- / sus- / subs-	@欄名	sub-	sus-	
+sub- / sus- / subs-	@關鍵字		sub- / sus- / subs- 外形群：依字逐一辨義	
+sub- / sus- / subs-	submarine			
+sub- / sus- / subs-	submission			
+sub- / sus- / subs-	submit			
+sub- / sus- / subs-	submissive			
+sub- / sus- / subs-	subsequent			
+sub- / sus- / subs-	subsequently	adv	隨後、之後	
+sub- / sus- / subs-	subsidy			
+sub- / sus- / subs-	subsidize	v	補助、資助	
+sub- / sus- / subs-	substance			
+sub- / sus- / subs-	substantial			
+sub- / sus- / subs-	substantially	adv	大幅地、實質上	
+sub- / sus- / subs-	substantiate	v	證實、證明…有根據	
+sub- / sus- / subs-	substantive	a	實質的、真實的	
+sub- / sus- / subs-	subtle			
+sub- / sus- / subs-	subtly	adv	微妙地	
+sub- / sus- / subs-	subtract			
+sub- / sus- / subs-	subtraction	n	減法	
+sub- / sus- / subs-	suburban			
+sub- / sus- / subs-	suburb	n	郊區	
+sub- / sus- / subs-	subside	v	減弱、平息、消退	
+sub- / sus- / subs-	subscribe	v	訂閱、認同	
+sub- / sus- / subs-	subscription	n	訂閱、訂閱費	
+sub- / sus- / subs-	subscriber	n	訂閱者	
+sub- / sus- / subs-	suspect	v	懷疑、猜想	
+sub- / sus- / subs-	suspected	a	被懷疑的	
+sub- / sus- / subs-	suspect	n&a	嫌疑犯&可疑的	
+sub- / sus- / subs-	suspicion			
+sub- / sus- / subs-	suspicious			
+sub- / sus- / subs-	suspiciously	adv	可疑地	
+sub- / sus- / subs-	suspend			
+sub- / sus- / subs-	suspension	n	暫停、停學、懸吊	
+sub- / sus- / subs-	suspense	n	懸念、焦慮	
+sub- / sus- / subs-	suspenseful	a	懸疑的、令人緊張的	
+sub- / sus- / subs-	sustain			
+sub- / sus- / subs-	sustainable			
+sub- / sus- / subs-	sustainability	n	永續性	
+sub- / sus- / subs-	@對照	submit	suspect	
+sub- / sus- / subs-	@對照	subtle	suspect	
+sub- / sus- / subs-	@對照	submission	suspicion	
+sub- / sus- / subs-	@對照	submissive	suspicious	
+sub- / sus- / subs-	@對照	subtly	suspiciously	
+sub- / sus- / subs-	@對照	suburban	suspected	
+sub- / sus- / subs-	@對照	subside	suspend	
+sub- / sus- / subs-	@對照	subsidy	suspense	
+sub- / sus- / subs-	@對照	subsidize	suspenseful	
+sub- / sus- / subs-	@對照	subscription	suspension	
+sub- / sus- / subs-	@對照	substance	sustain	
+sub- / sus- / subs-	@對照	substantial	sustainable	
+sub- / sus- / subs-	@對照	substantially	sustainability	
+sub- / sus- / subs-	@對照	submarine		
+sub- / sus- / subs-	@對照	subsequent		
+sub- / sus- / subs-	@對照	subsequently		
+sub- / sus- / subs-	@對照	substantiate		
+sub- / sus- / subs-	@對照	substantive		
+sub- / sus- / subs-	@對照	subtract		
+sub- / sus- / subs-	@對照	subtraction		
+sub- / sus- / subs-	@對照	suburb		
+sub- / sus- / subs-	@對照	subscribe		
+sub- / sus- / subs-	@對照	subscriber		

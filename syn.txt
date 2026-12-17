@@ -1,0 +1,711 @@
+situation / circumstance / condition / state	@關鍵字		情況、環境、條件：circumstance / situation / condition	
+situation / circumstance / condition / state	@關鍵字		情況、處境、條件	
+situation / circumstance / condition / state	situation		情況、局勢；描述某個時間點或背景下事情的整體狀態。 - in this situation：在這個局勢／情況中	3-01
+situation / circumstance / condition / state	circumstance		情況、環境因素；常指影響事件或決定的外在條件，常用複數circumstances。 - under the circumstances：在這種情況下	4-02
+situation / circumstance / condition / state	condition	n	條件、狀況；可指必須符合的要求，也可指人、物或環境目前的狀態。 - in good condition：狀況良好 - on condition that：條件是......	補充
+situation / circumstance / condition / state	state	n	狀態；強調某人或某物所處的狀態。	補充
+probability / potential / prospect / odds / …	@關鍵字		可能性、機率、勝算：likelihood / odds / possibility / chance	
+probability / potential / prospect / odds / …	@關鍵字		機會、可能性	
+probability / potential / prospect / odds / …	probability		機率、概率；較正式或數學化，常可量化。	3-01
+probability / potential / prospect / odds / …	potential		潛力、可能性；強調尚未實現但有機會發展的能力或結果。	4-04
+probability / potential / prospect / odds / …	prospect		前景、可能性；常指未來成功或發展的機會。	5-02
+probability / potential / prospect / odds / …	odds		勝算、機率比；常用複數，特別常見於競賽、賭局或某事發生的機率。 - the odds are against us：我們勝算不高	5-12
+probability / potential / prospect / odds / …	likelihood		發生的可能性／機率；較正式，常談可能性高低。 - likelihood of success：成功的可能性	5-14
+probability / potential / prospect / odds / …	possibility	n	可能性；表示某事有可能發生，不一定高。 - a possibility that...：......這種可能性	補充
+probability / potential / prospect / odds / …	chance	n	機會、可能性；日常用語，也可指偶然性。	補充
+probability / potential / prospect / odds / …	@備註		chance 也有「機會」之意；possibility / likelihood 多半只談事情會不會發生。	
+remains / ruins / debris / relic / …	@關鍵字		遺留物、遺跡、廢墟：remains / ruins	
+remains / ruins / debris / relic / …	@關鍵字		遺跡、遺骸與廢墟	
+remains / ruins / debris / relic / …	remains		遺留物、殘骸、遺體；指某物剩下的部分。常用複數形式。 - human remains：人體遺骸 - the remains of a meal：剩餘的食物	3-01
+remains / ruins / debris / relic / …	ruins	n	廢墟、遺跡；通常指建築或城市被破壞後留下的殘存部分。 - ancient ruins：古代遺跡 - lie in ruins：成為廢墟	4-15
+remains / ruins / debris / relic / …	debris		碎片、殘骸、瓦礫；通常是散落的破碎物。	5-20
+remains / ruins / debris / relic / …	relic	n	遺物、遺跡；常指具有歷史或宗教價值的物品，也可比喻過時的事物。	補充
+remains / ruins / debris / relic / …	remnant	n	殘餘、剩餘的一小部分，常指布料、群體或事物留下的部分。	補充
+remains / ruins / debris / relic / …	wreckage	n	失事後的殘骸，常指飛機、船隻、車輛等。	補充
+remains / ruins / debris / relic / …	rubble	n	瓦礫、碎石，尤其是建築物倒塌後的碎塊。	補充
+remains / ruins / debris / relic / …	@備註		遗迹通常用 ruins；剩餘部分／遺骸通常用remains；散落碎片常用 debris。	
+recognize / confess / grant / acknowledge / …	@關鍵字		承認、坦承、讓步	
+recognize / confess / grant / acknowledge / …	recognize		認出；承認某事的價值、地位或事實。	3-01
+recognize / confess / grant / acknowledge / …	confess		坦白錯誤、罪行或秘密，常有道德／法律意味。	4-15
+recognize / confess / grant / acknowledge / …	grant		承認某點成立；也可指正式授予。	5-01
+recognize / confess / grant / acknowledge / …	acknowledge		承認某事存在或其重要性，也可表示確認收到。	5-05
+recognize / confess / grant / acknowledge / …	concede		勉強承認對方有理或自己錯了；也可指讓步。	5-10
+recognize / confess / grant / acknowledge / …	disclose		正式揭露資訊，尤其原本保密的資訊。	5-11
+recognize / confess / grant / acknowledge / …	admit	v	承認某事是真的，常用於錯誤、事實或不情願承認的事。	補充
+property / possession / estate / asset	property	n	財產（房地產或物品，不可數）	3-01
+property / possession / estate / asset	possession	n	某人實際持有的物品，常用複數	4-06
+property / possession / estate / asset	estate	n	大片土地、房地產，偏不動產	5-02
+property / possession / estate / asset	asset	n	有價值、能帶來好處的資產	5-15
+terrific / fantastic / fabulous / superb	terrific	a	口語的「超棒」，語氣強	3-01
+terrific / fantastic / fabulous / superb	fantastic	a	口語的「極好」，語氣強	4-14
+terrific / fantastic / fabulous / superb	fabulous	a	口語的「極棒」，語氣誇張	5-14
+terrific / fantastic / fabulous / superb	superb	a	較正式，強調品質、表現「一流」。	5-21
+responsibility / obligation / commitment / liability / …	@關鍵字		責任、職責、問責：accountability / responsibility / duty	
+responsibility / obligation / commitment / liability / …	@關鍵字		責任、義務	
+responsibility / obligation / commitment / liability / …	responsibility		責任；對某事負責，也可指職責或照顧某人的責任。	3-02
+responsibility / obligation / commitment / liability / …	obligation		義務、責任；常帶有法律、契約或道德上的約束。	5-08
+responsibility / obligation / commitment / liability / …	commitment		承諾、投入；強調自己承諾要做的事。	5-08
+responsibility / obligation / commitment / liability / …	liability		法律責任、賠償責任；也可指負債或不利因素。	5-23
+responsibility / obligation / commitment / liability / …	accountability	n	可問責性、應負責任；強調必須對決策、行為或結果作出交代，並接受檢視。	補充
+responsibility / obligation / commitment / liability / …	duty	n	義務、職責；通常來自職位、法律、道德或規定。	補充
+responsibility / obligation / commitment / liability / …	blame	n	責怪、責任歸咎；偏向誰應為錯誤負責。	補充
+responsibility / obligation / commitment / liability / …	answerability	n	須作出解釋／交代的責任，較正式且少見。	補充
+responsibility / obligation / commitment / liability / …	@備註		responsibility 是「你負責什麼」；accountability 是「你是否必須為結果交代」；duty 是「你有義務做什麼」。	
+achieve / attain	@關鍵字		取得、獲得、達成（不只 obtain / acquire / gain）	
+achieve / attain	achieve		透過努力成功完成目標；強調成果。	3-02
+achieve / attain	attain	v	經努力達到某個目標、水準或地位。	補充
+attitude / prospect / perspective / viewpoint / …	@關鍵字		前景、觀點、角度	
+attitude / prospect / perspective / viewpoint / …	attitude		對人事物的態度或心理傾向。	3-02
+attitude / prospect / perspective / viewpoint / …	prospect		未來的可能性或前景；也可指景色。	5-02
+attitude / prospect / perspective / viewpoint / …	perspective		看待事情的角度、觀點；也可指透視法。	5-06
+attitude / prospect / perspective / viewpoint / …	viewpoint		某人看事情的立場或角度。	5-09
+attitude / prospect / perspective / viewpoint / …	stance		對議題所採取的立場，常用於公共議題。	5-24
+attitude / prospect / perspective / viewpoint / …	outlook	n	對未來的展望；也可指某人的觀點或態度。	補充
+attitude / prospect / perspective / viewpoint / …	standpoint	n	判斷或思考事情的出發點。	補充
+attitude / prospect / perspective / viewpoint / …	angle	n	切入問題的角度；也可指幾何角度。	補充
+strength / advantage / virtue / merit	strength	n	強項、長處（多指個人或事物的力量優勢）	3-02
+strength / advantage / virtue / merit	advantage	n	相較對手的有利條件、優勢。	3-03
+strength / advantage / virtue / merit	virtue	n	品德上的優點、美德	4-09
+strength / advantage / virtue / merit	merit	n	值得稱讚的優點，常用於評價	4-10
+variety / category / variation	variety	n	多樣性、種類繁多	3-02
+variety / category / variation	category	n	分類後的類別、範疇。	4-09
+variety / category / variation	variation	n	同一事物的變化、變體、差異量。	5-05
+imagination / fancy	imagination	n	想像力，創造畫面與點子的能力。	3-02
+imagination / fancy	fancy	n	想像、幻想（偏不切實際的念頭）	3-22
+response / reaction	response	n	對問題、要求、刺激所作的回應，可以是有意的回答。	3-02
+response / reaction	reaction	n	受到刺激後自然產生的反應（情緒、化學、身體）。	3-03
+perform / enforce / execute / implement	perform	v	執行任務、履行職責、表演。	3-02
+perform / enforce / execute / implement	enforce	v	強制實施法律、規定。	4-10
+perform / enforce / execute / implement	execute	v	依計畫或命令正式執行	5-02
+perform / enforce / execute / implement	implement	v	把計畫、政策付諸實行	5-20
+colorful / vivid / graphic	colorful	a	色彩豐富、生動有趣	3-02
+colorful / vivid / graphic	vivid	a	鮮明、逼真，常形容記憶、描述、想像。	3-15
+colorful / vivid / graphic	graphic	a	描寫生動寫實，有時很露骨	5-19
+reveal / leak / demonstrate / expose / …	@關鍵字		揭露、發現、公開：disclose / uncover / reveal	
+reveal / leak / demonstrate / expose / …	@關鍵字		揭露、揭開	
+reveal / leak / demonstrate / expose / …	reveal		揭露、顯示，使原本不知道的事變得可知；範圍最廣。	3-03
+reveal / leak / demonstrate / expose / …	leak		洩漏機密資訊，常指未經授權流出。	3-24
+reveal / leak / demonstrate / expose / …	demonstrate		證明、展示，重點是用證據或示範呈現。	4-05
+reveal / leak / demonstrate / expose / …	expose		揭露不好的事、弱點或醜聞；也可指使暴露於危險或外在環境。	4-06
+reveal / leak / demonstrate / expose / …	uncover		揭發、發現隱藏的事實或問題，常暗示經過調查。 - uncover a scandal - uncover evidence	5-10
+reveal / leak / demonstrate / expose / …	disclose		正式透露資訊，常指原本保密或不願公開的資料。 - disclose personal information - disclose the truth	5-11
+reveal / leak / demonstrate / expose / …	indicate	v	指出、顯示，通常只是提供跡象，不一定完全揭露。	補充
+reveal / leak / demonstrate / expose / …	divulge	v	洩露秘密或機密，較正式，常帶有不該透露的意味。	補充
+reveal / leak / demonstrate / expose / …	@備註		reveal 可中性；disclose 較正式；uncover / expose 常帶有揭發隱情的意味。	
+mission / enterprise / venture / undertaking	@關鍵字		探索、遠征、冒險、事業：expedition / quest / adventure / venture	
+mission / enterprise / venture / undertaking	mission		任務、使命；有明確目的或責任。	3-03
+mission / enterprise / venture / undertaking	enterprise		企業、事業；也可指有創意與冒險精神的計畫。	5-03
+mission / enterprise / venture / undertaking	venture		冒險行動、風險性事業；作動詞可表示冒險前往或嘗試。 - business venture：商業冒險／創業計畫	5-10
+mission / enterprise / venture / undertaking	undertaking	n	任務、事業；通常需要投入時間或努力。	補充
+destroy / ruin / wreck / corrupt / …	@關鍵字		破壞、損壞、毀滅、糟蹋：break / damage / destroy / ruin / wreck / spoil	
+destroy / ruin / wreck / corrupt / …	@關鍵字		破壞、損壞	
+destroy / ruin / wreck / corrupt / …	destroy		摧毀、毀滅；強調徹底破壞，使其不復存在或無法使用。	3-03
+destroy / ruin / wreck / corrupt / …	ruin		毀掉、使破產／名譽受損；也可指把事情、計畫或體驗搞砸。	4-15
+destroy / ruin / wreck / corrupt / …	wreck		嚴重破壞、撞毀；常用於車輛、船隻、建築，也可比喻嚴重破壞某人的生活或情緒。	4-21
+destroy / ruin / wreck / corrupt / …	corrupt		使腐敗、使墮落；也可指資料或檔案損毀。	5-13
+destroy / ruin / wreck / corrupt / …	devastate	v	嚴重摧毀；也可指使人極度震驚或悲痛。	補充
+destroy / ruin / wreck / corrupt / …	@備註		damage 不一定完全毀壞；destroy 程度最徹底；ruin 常指使整體結果變得糟糕；spoil 常指破壞原本的美好或品質。	
+moral / ethical	moral	a	辨別是非的、道德上的	3-03
+moral / ethical	ethical	a	符合倫理原則、職業道德的。	5-07
+structure / fabric	structure	n	整體的結構、組織方式	3-03
+structure / fabric	fabric	n	比喻社會、制度等交織而成的結構	5-03
+naked / bare	naked	a	人身上沒穿衣服；也比喻赤裸裸、無遮掩	3-03
+naked / bare	bare	a	沒有覆蓋、光禿禿，可用於物或身體部位	3-14
+edit / revise / alter / modify / …	@關鍵字		修補、修改、修訂：mend / amend / modify / revise	
+edit / revise / alter / modify / …	edit		編輯文字、影片或內容，常涉及刪改、整理。	3-04
+edit / revise / alter / modify / …	revise		修訂、修改文章、計畫或內容；也可指複習功課（英式英文常見）。 - revise an essay / revise a plan	4-15
+edit / revise / alter / modify / …	alter		改變、修改，較廣泛；可指外觀、尺寸、計畫或情況。	5-02
+edit / revise / alter / modify / …	modify		修改、調整，使某物有所不同；不一定是修正錯誤。 - modify a design / modify one's behavior	5-08
+edit / revise / alter / modify / …	amend		修正正式文件、法律、條文或提案；重點是修正內容。 - amend the law / amend a proposal	5-24
+edit / revise / alter / modify / …	rectify	v	矯正錯誤或問題，正式用語。	補充
+considerable / plentiful / plentiful/abundant / abundant / …	@關鍵字		足夠、充裕、大量（含較正式／較少見字）	
+considerable / plentiful / plentiful/abundant / abundant / …	@關鍵字		足夠、適當、充裕：ample / sufficient / enough / adequate	
+considerable / plentiful / plentiful/abundant / abundant / …	@關鍵字		足夠、充足	
+considerable / plentiful / plentiful/abundant / abundant / …	considerable		相當大的、可觀的，強調程度或數量值得注意。	3-04
+considerable / plentiful / plentiful/abundant / abundant / …	plentiful		充足、豐富，語氣比 abundant 日常。	4-24
+considerable / plentiful / plentiful/abundant / abundant / …	plentiful/abundant	a	豐富、大量，強調數量很多，不只是達到需求。	4-24
+considerable / plentiful / plentiful/abundant / abundant / …	abundant		豐富、大量，常指資源、供應或自然產物。	5-17
+considerable / plentiful / plentiful/abundant / abundant / …	copious	a	大量的、豐沛的，較正式，常形容資訊、筆記、細節、汗水。	補充
+considerable / plentiful / plentiful/abundant / abundant / …	profuse	a	大量且豐盛的，常搭配 apologies、thanks、sweat、growth。	補充
+considerable / plentiful / plentiful/abundant / abundant / …	bountiful	a	豐饒的、慷慨提供的，常形容收成、自然資源。	補充
+considerable / plentiful / plentiful/abundant / abundant / …	lavish	a	大量且慷慨的；也可指奢華的。	補充
+considerable / plentiful / plentiful/abundant / abundant / …	prolific	a	多產的，常形容作家、藝術家、研究者或植物。	補充
+pretend / mock	pretend	v	假裝（做出某種樣子）。	3-04
+pretend / mock	mock	v	模仿某人來嘲笑，帶嘲諷意	5-15
+elective / optional	elective	n	選修課（美式）	3-04
+elective / optional	optional	a	可選擇、非強制的。	5-20
+background / context / setting	background	n	背景資料、個人出身經歷、畫面後景。	3-05
+background / context / setting	context	n	理解字詞或事件所需的上下文、前後情境。	4-13
+background / context / setting	setting	n	故事或事件發生的時間地點、環境	5-03
+tricky / cunning	tricky	a	狡猾、耍小手段；也指事情棘手	3-05
+tricky / cunning	cunning	a	善用計謀的狡猾，帶聰明老練的意味	4-23
+portion / proportion / ratio / segment	portion	n	整體中的一部分，或分到的一份	3-05
+portion / proportion / ratio / segment	proportion	n	部分與整體的比例關係	5-02
+portion / proportion / ratio / segment	ratio	n	兩個數量之間的比率。	5-02
+portion / proportion / ratio / segment	segment	n	可切分出的一段、一部分	5-09
+honor / publicity / reputation / fame / …	honor	n	榮譽、名譽、榮幸	3-05
+honor / publicity / reputation / fame / …	publicity	n	受到公眾關注或宣傳（可正可負）。	4-02
+honor / publicity / reputation / fame / …	reputation	n	長期累積、他人對你的評價與名聲。	4-12
+honor / publicity / reputation / fame / …	fame	n	廣為人知的名氣（多指因成就而出名）。	4-17
+honor / publicity / reputation / fame / …	celebrity	n	名氣、名望；更常指名人本人	5-18
+steep / sheer	steep	a	坡度陡，但仍可攀爬；也形容價格急遽上升	3-05
+steep / sheer	sheer	a	幾乎垂直的陡峭，常形容峭壁	5-16
+mend / restore / repair / renovate	@關鍵字		修補、修改、修訂：mend / amend / modify / revise	
+mend / restore / repair / renovate	mend		修補破損的東西，也可指改善關係或健康狀況。 - mend a hole / mend a relationship	3-06
+mend / restore / repair / renovate	restore		修復並恢復原狀，常指建築、藝術品、系統或健康。	4-11
+mend / restore / repair / renovate	repair	v	修理故障或損壞的物品。	補充
+mend / restore / repair / renovate	renovate	v	翻新建築物或房間。	補充
+practical / reasonable / realistic / viable / …	@關鍵字		實際可行與符合現實：practical / realistic	
+practical / reasonable / realistic / viable / …	practical		實用的、切實可行的；重點是「實際操作上有用、做得到」。 - a practical solution：實用的解決方法 - practical experience：實務經驗	3-06
+practical / reasonable / realistic / viable / …	reasonable		合理的，符合常理或可接受的程度。	3-06
+practical / reasonable / realistic / viable / …	realistic		現實的、切合實際的；重點是「符合真實情況，不脫離現實」。 - a realistic goal：符合現實的目標 - realistic expectations：合理且符合現實的期待	4-11
+practical / reasonable / realistic / viable / …	viable		可行且有機會成功／持續的，常用於方案、企業、經濟模式。	5-12
+practical / reasonable / realistic / viable / …	feasible	a	可行的，常用於計畫、方案、工程或政策，強調條件上做得到。	補充
+practical / reasonable / realistic / viable / …	workable	a	行得通、可操作的，強調實際執行時能運作。	補充
+flesh / muscle / meat / tissue / …	@關鍵字		肉、肉體與組織：flesh / meat	
+flesh / muscle / meat / tissue / …	flesh		肉體、肌肉與皮膚之間的軟組織；也可指水果的果肉。通常不直接用來泛指餐桌上的肉。	3-06
+flesh / muscle / meat / tissue / …	muscle		肌肉，指具有收縮功能的肌肉組織。	3-06
+flesh / muscle / meat / tissue / …	meat	n	肉，通常指可供食用的動物肉。	補充
+flesh / muscle / meat / tissue / …	tissue	n	組織，生物學或醫學用語，範圍比 flesh 更廣。	補充
+flesh / muscle / meat / tissue / …	pulp	n	果肉、紙漿；特別常指柔軟、糊狀的果肉。	補充
+flesh / muscle / meat / tissue / …	flesh and blood	n	血肉之軀；也可指親人、骨肉。	補充
+profit / margin	profit	n	商業利潤、獲利	3-06
+profit / margin	margin	n	利潤空間、差額（售價減成本）	4-17
+dust / dirt / junk / litter	dust	n	細小的灰塵	3-06
+dust / dirt / junk / litter	dirt	n	泥土、髒污，較粗、較髒	3-06
+dust / dirt / junk / litter	junk	n	無用、破舊的雜物	3-22
+dust / dirt / junk / litter	litter	n	散落在地的垃圾（公共場所）	3-22
+warning / caution	warning	n	事前的警告、警訊。	3-06
+warning / caution	caution	n	小心、謹慎，強調態度	5-11
+sufficient / adequate / inadequate / ample / …	@關鍵字		足夠、充裕、大量（含較正式／較少見字）	
+sufficient / adequate / inadequate / ample / …	@關鍵字		足夠、適當、充裕：ample / sufficient / enough / adequate	
+sufficient / adequate / inadequate / ample / …	@關鍵字		足夠、充足	
+sufficient / adequate / inadequate / ample / …	sufficient		足以滿足特定需求或目的，較正式。	3-07
+sufficient / adequate / inadequate / ample / …	adequate		達到最低或基本要求；夠用但未必充裕。	4-05
+sufficient / adequate / inadequate / ample / …	inadequate		不足的、不適當的；是 adequate 的反義字。	4-05
+sufficient / adequate / inadequate / ample / …	ample		充裕、有餘裕，通常比 adequate 更寬裕。	5-09
+sufficient / adequate / inadequate / ample / …	enough	a	一般用語，表示數量或程度足夠。	補充
+sufficient / adequate / inadequate / ample / …	insufficient	a	不足的、不夠的；是 sufficient 的反義字。	補充
+observe / witness / notice / look at	@關鍵字		觀察、檢查、仔細察看	
+observe / witness / notice / look at	observe		仔細觀察，也可指遵守規則或評論。	3-07
+observe / witness / notice / look at	witness		親眼目睹事件發生，不只是一般觀察。	4-09
+observe / witness / notice / look at	notice	v	注意到某個細節，常指原本沒特別留意而察覺。	補充
+observe / witness / notice / look at	look at	v	看；最一般。	補充
+observe / submit to / obey / follow	@關鍵字		遵守、符合、依附	
+observe / submit to / obey / follow	@關鍵字		遵守、符合規範：comply / conform	
+observe / submit to / obey / follow	@關鍵字		遵守、符合	
+observe / submit to / obey / follow	observe		遵守法律、規則或習俗；也有觀察之意。	3-07
+observe / submit to / obey / follow	submit to	phr	順從權威、控制或某種處境。	5-02
+observe / submit to / obey / follow	obey	v	服從人、命令或規則。	補充
+observe / submit to / obey / follow	follow	v	遵循指示、建議或規則；最一般。	補充
+adviser/advisor / consultant / counselor/counsellor	@關鍵字		顧問、諮詢者、法律顧問：adviser / consultant / counselor	
+adviser/advisor / consultant / counselor/counsellor	adviser/advisor	n	顧問、提供建議的人；範圍最廣，可用於學業、政策、財務、法律等領域。 - legal adviser：法律顧問，提供法律意見的通用稱呼	3-07
+adviser/advisor / consultant / counselor/counsellor	consultant		專業顧問，通常受聘提供專門知識、分析或改善方案，例如management consultant、IT consultant。	4-08
+adviser/advisor / consultant / counselor/counsellor	counselor/counsellor	n	輔導員、諮商師、提供指導或支持的人；也可指法律顧問，尤其在美式法律語境中。	5-14
+adviser/advisor / consultant / counselor/counsellor	@備註		為什麼法律顧問不一定叫 consultant？ consultant 強調受聘提供專業建議或改善方案，並不表示此人是律師或具有法律執業資格。法律領域慣用legal adviser、legal counsel；若要指具律師資格的法律專業人士，通常用lawyer / attorney（依地區而異）。legal consultant 也存在，但不應把它當成所有「法律顧問」的固定翻譯。	
+adviser/advisor / consultant / counselor / counsel	@關鍵字		顧問與提供建議的人	
+adviser/advisor / consultant / counselor / counsel	adviser/advisor	n	提供建議的人，範圍廣。	3-07
+adviser/advisor / consultant / counselor / counsel	consultant		在專業領域提供諮詢的人，常見於商業、管理、技術。	4-08
+adviser/advisor / consultant / counselor / counsel	counselor		提供個人、學業或心理輔導的人；也可指法律顧問（特定語境）。	5-14
+adviser/advisor / consultant / counselor / counsel	counsel		可作名詞表示法律顧問／法律意見，也可作動詞表示提供建議。	5-14
+suspect / doubt / question / mistrust / …	@關鍵字		可疑、懷疑、不確定	
+suspect / doubt / question / mistrust / …	suspect		懷疑某人做了某事；也指嫌疑犯。	3-08
+suspect / doubt / question / mistrust / …	doubt	v	不確定某事是否真實，常表示缺乏信心。	補充
+suspect / doubt / question / mistrust / …	question	v	對某事的正確性或合理性提出質疑。	補充
+suspect / doubt / question / mistrust / …	mistrust	v	不信任某人，常因認為對方不誠實。	補充
+suspect / doubt / question / mistrust / …	distrust	v	缺乏信任；比 doubt 更偏向對人的不信任。	補充
+lord / nobility	lord	n	領主、貴族	3-08
+lord / nobility	nobility	n	貴族階級（集合名詞）	5-17
+conscious / sober	conscious	a	神智清醒、有知覺（不是昏迷）	3-08
+conscious / sober	sober	a	沒喝醉的清醒	5-12
+promote / boost / stimulate / facilitate	promote	v	促進發展、推廣	3-08
+promote / boost / stimulate / facilitate	boost	v	使快速增加（信心、銷量、經濟）。	5-03
+promote / boost / stimulate / facilitate	stimulate	v	刺激、激發活動或反應。	5-13
+promote / boost / stimulate / facilitate	facilitate	v	使過程更容易、更順利（較正式）。	5-20
+decrease / dip / decline / descend	decrease	v	減少、下降（中性、泛稱）	3-08
+decrease / dip / decline / descend	dip	v	短暫、小幅下跌或浸入	3-22
+decrease / dip / decline / descend	decline	v	逐漸衰退、下降	5-05
+decrease / dip / decline / descend	descend	v	由高處往低處移動	5-10
+element / essence / component	element	n	構成整體的基本要素、元素。	3-08
+element / essence / component	essence	n	最核心、最本質的部分	5-03
+element / essence / component	component	n	組成機器、系統的零件、成分。	5-04
+odd / queer / peculiar / weird / …	@關鍵字		奇怪、特殊、古怪：weird / peculiar / odd / strange / bizarre / queer	
+odd / queer / peculiar / weird / …	@關鍵字		奇怪、異常	
+odd / queer / peculiar / weird / …	odd		奇怪的、不尋常的；也可表示奇數。常指某個細節或情況有點不對勁。	3-09
+odd / queer / peculiar / weird / …	queer		歷史上有「奇怪的」意思，但在現代也常作 LGBTQ+ 身分用語；用來形容人時須注意語境，可能被視為冒犯，不建議當作一般的「奇怪」來使用。	3-22
+odd / queer / peculiar / weird / …	peculiar		特別的、古怪的；可只是「某人／某物特有的」，不一定負面。 - a peculiar habit：奇特的習慣 - be peculiar to：為......所特有	4-12
+odd / queer / peculiar / weird / …	weird		怪異的、令人不自在或難以理解的；口語常見，語氣較強。	5-03
+odd / queer / peculiar / weird / …	bizarre		極其怪異、荒誕的，程度通常比 strange / odd 強。	5-03
+odd / queer / peculiar / weird / …	strange	a	奇怪的、陌生的；最中性、最廣泛。	補充
+odd / queer / peculiar / weird / …	unusual	a	不尋常的；比 weird 中性，單純表示少見。	補充
+odd / queer / peculiar / weird / …	eccentric	a	古怪的、不循常規的，常形容人的個性或行為。	補充
+odd / queer / peculiar / weird / …	@備註		奇怪程度大致感覺：unusual / odd → strange / peculiar → weird → bizarre；但實際強度會隨語境改變。	
+quote / cite	quote	v	引用原話	3-09
+quote / cite	cite	v	引用資料、作者或例證作為根據。	5-02
+mental / psychological	mental	a	泛指心智、心理方面（相對於身體）。	3-09
+mental / psychological	psychological	a	與心理學、心理因素有關。	4-11
+extremely / badly / dearly	extremely	adv	極其、非常（修飾形容詞）。	3-09
+extremely / badly / dearly	badly	adv	非常、強烈地，常接 need、want、hurt	3-11
+extremely / badly / dearly	dearly	adv	非常、深切地，常接 love、miss	3-24
+risk / stake	risk	n	可能造成損失或危險的風險	3-09
+risk / stake	stake	n	賭注、利害關係，暗示可能失去重要事物	5-07
+loose / relaxed	loose	a	不緊的、鬆脫的；約束不足	3-09
+loose / relaxed	relaxed	a	（規定、氣氛）寬鬆；人覺得放鬆	3-10
+quit / cease	quit	v	辭職、戒除、放棄，口語常用	3-09
+quit / cease	cease	v	停止，較正式	4-10
+survey / inspect / examine / scrutinize	@關鍵字		觀察、檢查、仔細察看	
+survey / inspect / examine / scrutinize	survey		概括檢視一個區域／情況；也可指做問卷調查。	3-10
+survey / inspect / examine / scrutinize	inspect		為了確認狀況、品質或問題而正式檢查。	3-19
+survey / inspect / examine / scrutinize	examine	v	仔細檢查或研究，適用於物品、證據、身體、問題。	補充
+survey / inspect / examine / scrutinize	scrutinize	v	極仔細、批判性地檢視，常暗示找錯誤或可疑處。	補充
+survey / poll / research / study	@關鍵字		調查、研究、問卷：investigation / survey	
+survey / poll / research / study	survey		調查、問卷；常用來蒐集一群人的意見、習慣或統計資料，也可指概略檢視某領域。 - conduct a survey：進行問卷／抽樣調查	3-10
+survey / poll / research / study	poll		民意調查、投票調查；常用於政治或公眾意見。	3-10
+survey / poll / research / study	research		研究；有系統地蒐集、分析資料以增加知識或回答問題。 - carry out research：進行研究	4-01
+survey / poll / research / study	study	n	研究、研讀；範圍廣，可指學術研究或個別研究。	補充
+rough / crude	rough	a	粗略、不精確的；表面粗糙	3-10
+rough / crude	crude	a	做工粗糙、不精細；也指粗俗	5-15
+proof / evidence / certificate	proof	n	證明（足以確定為真）	3-10
+proof / evidence / certificate	evidence	n	證據（支持判斷，不可數）	4-01
+proof / evidence / certificate	certificate	n	正式核發的證書、證明文件。	5-18
+sin / offense	sin	n	宗教或道德上的罪	3-10
+sin / offense	offense	n	違法行為、冒犯	4-24
+territory / realm	territory	n	地理上的領土、地盤、管轄區。	3-10
+territory / realm	realm	n	王國；常比喻知識、活動、興趣的領域。	5-09
+assume / perceive	assume	v	缺乏確切證據下假定、認為	3-10
+assume / perceive	perceive	v	察覺到，進而認為	5-01
+satisfactory / acceptable / appropriate	@關鍵字		足夠、充裕、大量（含較正式／較少見字）	
+satisfactory / acceptable / appropriate	@關鍵字		足夠、適當、充裕：ample / sufficient / enough / adequate	
+satisfactory / acceptable / appropriate	@關鍵字		足夠、充足	
+satisfactory / acceptable / appropriate	satisfactory		令人滿意、達到可接受標準；強調品質或結果令人接受。	3-11
+satisfactory / acceptable / appropriate	acceptable		可接受的，達到最低可接受標準。	3-16
+satisfactory / acceptable / appropriate	appropriate		適當、合宜；重點不是數量足夠，而是符合情境。	4-05
+dock / harbor/harbour / pier / wharf / …	@關鍵字		碼頭與防波設施：pier / dock	
+dock / harbor/harbour / pier / wharf / …	dock		碼頭、船塢；可指船隻停靠、裝卸貨物的地方，也可指供船舶維修的船塢。	3-11
+dock / harbor/harbour / pier / wharf / …	harbor/harbour	n	港口、避風港，指較大的水域或港灣，不是單一碼頭。	3-11
+dock / harbor/harbour / pier / wharf / …	pier		碼頭、突堤，通常是從岸邊向水面延伸的結構，可供人行走、停靠船隻或釣魚。	5-11
+dock / harbor/harbour / pier / wharf / …	wharf	n	碼頭，通常是沿岸供船隻停靠、裝卸貨物的設施，較常見於港口語境。	補充
+dock / harbor/harbour / pier / wharf / …	jetty	n	防波堤、突堤，常用來保護港口或引導水流。	補充
+dock / harbor/harbour / pier / wharf / …	marina	n	遊艇碼頭，通常提供私人船隻停泊與相關服務。	補充
+dock / harbor/harbour / pier / wharf / …	@備註		dock 也可作動詞，表示使船靠岸；dock a ship。	
+reserve / retain / sustain / keep / …	@關鍵字		保存、維持、保留、支撐	
+reserve / retain / sustain / keep / …	reserve		預留、保留供特定用途；也可指預訂。	3-11
+reserve / retain / sustain / keep / …	retain		繼續持有、不失去；較正式，常搭配control、rights、information。	4-07
+reserve / retain / sustain / keep / …	sustain		支撐、使持續；也可指承受傷害、損失或壓力。	5-04
+reserve / retain / sustain / keep / …	keep	v	保留、持有；最一般。	補充
+reserve / retain / sustain / keep / …	maintain	v	使某狀態持續；也指保養設備，或堅稱某觀點。	補充
+reserve / retain / sustain / keep / …	uphold	v	維護法律、原則、判決或價值；語氣正式。	補充
+reserve / retain / sustain / keep / …	perpetuate	v	使某事長期延續，常用於制度、刻板印象或不良現象。	補充
+faint / slight / delicate / subtle / …	@關鍵字		微妙、細微、不明顯	
+faint / slight / delicate / subtle / …	faint		微弱的、模糊的；常形容聲音、光線、氣味、記憶。	3-11
+faint / slight / delicate / subtle / …	slight		輕微的、少量的；程度不大。	4-05
+faint / slight / delicate / subtle / …	delicate		精細、脆弱或需要小心處理的；也可指微妙的情勢。	4-11
+faint / slight / delicate / subtle / …	subtle		微妙的、不易察覺的；常指差異、暗示、變化。	5-12
+faint / slight / delicate / subtle / …	obscure		不清楚、難理解或鮮為人知的。	5-15
+faint / slight / delicate / subtle / …	nuanced	a	具有細微差異的；能呈現複雜層次。	補充
+faint / slight / delicate / subtle / …	implicit	a	未明說但可從內容推知的；與 explicit 相對。	補充
+faint / slight / delicate / subtle / …	understated	a	刻意低調、不誇張的；表現得含蓄。	補充
+reserve / preserve / reservation / retain / …	@關鍵字		保留、預訂、儲備	
+reserve / preserve / reservation / retain / …	reserve		預留或保留；也可指預訂座位、房間。	3-11
+reserve / preserve / reservation / retain / …	preserve		保護並維持原狀。	4-04
+reserve / preserve / reservation / retain / …	reservation		預訂；保留；也可指疑慮或保留態度。	4-05
+reserve / preserve / reservation / retain / …	retain		繼續持有、不失去某物。	4-07
+reserve / preserve / reservation / retain / …	withhold	v	暫不提供或透露。	補充
+reserve / preserve / reservation / retain / …	store	v	儲存以供日後使用。	補充
+reserve / preserve / reservation / retain / …	stockpile	v	大量囤積物資，通常為未來需求或緊急情況。	補充
+reserve / preserve / reservation / retain / …	accumulate	v	逐漸累積，常指數量隨時間增加。	補充
+restrict / confine / limit / constrain / …	@關鍵字		限制、約束、阻止	
+restrict / confine / limit / constrain / …	restrict		以規則或條件限制某人的行動或使用權。	3-12
+restrict / confine / limit / constrain / …	confine		把人或事物限制在某個範圍或空間內。	5-22
+restrict / confine / limit / constrain / …	limit	v	限制數量、程度或範圍。	補充
+restrict / confine / limit / constrain / …	constrain	v	限制選擇或行動空間，常因資源、環境或壓力所致。	補充
+restrict / confine / limit / constrain / …	restrain	v	克制自己或控制他人的行動、情緒。	補充
+restrict / confine / limit / constrain / …	curb	v	抑制不良或過度的事物，如通膨、暴力、開支。	補充
+wicked / foul / nasty	wicked	a	邪惡、缺德的（道德上壞）。	3-12
+wicked / foul / nasty	foul	a	骯髒惡臭、品質或行為惡劣	5-01
+wicked / foul / nasty	nasty	a	令人厭惡、不友善、刻薄	5-21
+grab / rob / scramble	grab	v	很快抓取、搶過來	3-12
+grab / rob / scramble	rob	v	搶劫（受害者作受詞）：rob 人 of 物。	3-18
+grab / rob / scramble	scramble	v	慌忙爭搶（多人搶）	5-05
+grasp / squeeze / cling / grip	grasp	v	牢牢抓住；常比喻「理解」。	3-12
+grasp / squeeze / cling / grip	squeeze	v	用力擠壓、握緊	3-13
+grasp / squeeze / cling / grip	cling	v	緊緊依附不放；堅守信念。	5-05
+grasp / squeeze / cling / grip	grip	v	緊握、抓牢不放	5-05
+buzz / hum	buzz	v	昆蟲或機器發出嗡嗡聲	3-12
+buzz / hum	hum	v	平穩持續的低嗡聲	3-12
+journey / adventure / voyage / exploration / …	@關鍵字		探索、遠征、冒險、事業：expedition / quest / adventure / venture	
+journey / adventure / voyage / exploration / …	journey		旅程，強調從一處到另一處的過程，也可比喻人生歷程。	3-13
+journey / adventure / voyage / exploration / …	adventure		冒險、奇遇；強調新奇、刺激或未知經歷。	3-13
+journey / adventure / voyage / exploration / …	voyage		航海／長途航行，傳統上多指海上或太空旅程。	4-23
+journey / adventure / voyage / exploration / …	exploration		探索、勘查；強調探索未知領域或研究新事物。	5-10
+journey / adventure / voyage / exploration / …	quest		追尋、探索；重點是追求某個目標或答案，常帶有長期、艱辛或理想化的意味。 - a quest for truth：追尋真相	5-13
+journey / adventure / voyage / exploration / …	expedition		遠征、探險隊／行程；通常是有計畫、有目的的旅程，常為科學、軍事或探索任務。 - scientific expedition：科學考察	5-15
+pail / bucket / barrel / vessel / …	@關鍵字		容器與盛裝物：pail / bucket / barrel	
+pail / bucket / barrel / vessel / …	pail		提桶，通常是有把手、方便提取的桶；常見於美式英文，日常使用。	3-13
+pail / bucket / barrel / vessel / …	bucket		桶、提桶，最常見、最通用的說法，可裝水、沙子、清潔用品等。	3-13
+pail / bucket / barrel / vessel / …	barrel		大桶、木桶或圓桶，通常比 bucket 大很多，常用來儲存或運送酒、油等液體，也可用來表示一桶的量。	3-13
+pail / bucket / barrel / vessel / …	vessel		容器；較正式，也可指船隻或血管。	4-13
+pail / bucket / barrel / vessel / …	container		容器，泛稱，不限形狀或材質。	4-18
+pail / bucket / barrel / vessel / …	cask	n	木桶，常用於酒類熟成或儲存，較專門。	補充
+studio / workshop / seminar	studio	n	錄音、攝影、藝術創作的工作室	3-13
+studio / workshop / seminar	workshop	n	實作型工作坊，也指工作室	5-11
+studio / workshop / seminar	seminar	n	以討論、報告為主的研討會。	5-21
+swear / vow	swear	v	發誓，較口語	3-14
+swear / vow	vow	v	鄭重立誓、承諾，較正式堅定	5-21
+strategy / tactic	strategy	n	整體、長期的策略規劃。	3-14
+strategy / tactic	tactic	n	達成目標時採取的具體手段（常用複數）。	5-10
+cruel / brutal / vicious / savage / …	@關鍵字		殘忍、兇狠、暴力：vicious / cruel / brutal	
+cruel / brutal / vicious / savage / …	cruel		殘忍的，故意讓他人受苦或不顧他人感受；可形容人、行為、言語或命運。 - cruel treatment：殘忍的對待	3-15
+cruel / brutal / vicious / savage / …	brutal		殘暴的、野蠻的；強調暴力、嚴酷或毫不留情，也可形容競爭、天氣或真相。 - brutal conditions：嚴酷的環境	4-18
+cruel / brutal / vicious / savage / …	vicious		兇狠的、惡毒的；強調攻擊性、惡意或猛烈程度。 - vicious attack：猛烈／惡毒的攻擊	5-11
+cruel / brutal / vicious / savage / …	savage	a	野蠻的、兇猛的；形容暴力行為時語氣強烈，也可指猛烈的批評。	補充
+cruel / brutal / vicious / savage / …	ruthless	a	無情的、冷酷的；為達目的不顧他人感受或代價。	補充
+cruel / brutal / vicious / savage / …	merciless	a	毫不留情的、不留情面的。	補充
+cruel / brutal / vicious / savage / …	ferocious	a	兇猛的、猛烈的，常形容動物、攻擊、風暴或競爭。	補充
+cruel / brutal / vicious / savage / …	atrocious	a	極其殘暴／惡劣的；也可形容品質差得離譜。	補充
+acceptable / tolerable	acceptable	a	符合標準、可以接受。	3-16
+acceptable / tolerable	tolerable	a	不理想但還能忍受。	4-18
+communicate / transport / convey	communicate	v	溝通、傳達訊息（人與人）。	3-16
+communicate / transport / convey	transport	v	運送人或物	3-18
+communicate / transport / convey	convey	v	傳送物品；更常指傳達想法、感情。	4-12
+drown / overwhelm	drown	v	使溺斃、淹沒，偏具體	3-17
+drown / overwhelm	overwhelm	v	淹沒；多指被大量事物或情緒壓倒	5-08
+mess / confusion / disorder / chaos	mess	n	雜亂、一團糟的狀態	3-17
+mess / confusion / disorder / chaos	confusion	n	困惑、搞混（心理或情況）。	4-18
+mess / confusion / disorder / chaos	disorder	n	缺乏秩序、失序	4-20
+mess / confusion / disorder / chaos	chaos	n	極度混亂、失去控制。	5-13
+deed / behavior	deed	n	具體的行為、事蹟（偏文學、道德）。	3-17
+deed / behavior	behavior	n	一個人的行為舉止、行事方式。	4-03
+label / tag	label	n	產品上的標籤	3-17
+label / tag	tag	n	小標籤、吊牌、網路標記	3-17
+timber / lumber	timber	n	可供建築、造船的木材。	3-18
+timber / lumber	lumber	n	木材、木料（美式）	5-09
+stiff / keen / fierce	stiff	a	（競爭、處罰）嚴苛激烈	3-18
+stiff / keen / fierce	keen	a	（競爭）激烈；也指敏銳、熱切	4-21
+stiff / keen / fierce	fierce	a	猛烈、強悍，帶攻擊性。	4-22
+approve / endorse	approve	v	正式批准	3-18
+approve / endorse	endorse	v	公開支持、背書、為產品代言。	5-19
+echo / repetition	echo	v	重複他人的話、附和	3-19
+echo / repetition	repetition	n	重複的動作或內容（泛稱）。	4-15
+chip / ruin / fragment / debris	chip	n	小碎片、缺口	3-19
+chip / ruin / fragment / debris	ruin	n	廢墟、遺跡（常用複數）	4-15
+chip / ruin / fragment / debris	fragment	n	從整體分裂出的碎片、片段	5-16
+chip / ruin / fragment / debris	debris	n	散落的碎片、瓦礫、殘骸（集合，不可數）。	5-20
+awake / awaken / waken / arouse	awake	a	醒著的（不接受詞）	3-20
+awake / awaken / waken / arouse	awaken	v	喚醒；也指使覺醒	3-20
+awake / awaken / waken / arouse	waken	v	醒來或喚醒，用法較少見	4-05
+awake / awaken / waken / arouse	arouse	v	喚起情緒、興趣、懷疑、慾望	5-23
+spoil / damage / break / impair / …	@關鍵字		破壞、損壞、毀滅、糟蹋：break / damage / destroy / ruin / wreck / spoil	
+spoil / damage / break / impair / …	@關鍵字		破壞、損壞	
+spoil / damage / break / impair / …	spoil		弄壞、糟蹋；常指破壞樂趣、食物變質，或寵壞孩子。	3-21
+spoil / damage / break / impair / …	damage	v	損害、損壞；不一定完全壞掉，常指造成部分損傷。	補充
+spoil / damage / break / impair / …	break	v	弄破、打破、折斷；也可指違反規則或打破紀錄。常指物體失去完整性或功能。	補充
+spoil / damage / break / impair / …	impair	v	損害功能或能力，較正式，常用於視力、健康、判斷力。	補充
+spoil / damage / break / impair / …	deteriorate	v	惡化、逐漸變差，通常是不及物動詞，強調逐步變壞。	補充
+spoil / damage / break / impair / …	@備註		damage 不一定完全毀壞；destroy 程度最徹底；ruin 常指使整體結果變得糟糕；spoil 常指破壞原本的美好或品質。	
+luggage / baggage	luggage	n	行李（英式常用，不可數）	3-21
+luggage / baggage	baggage	n	行李（美式常用）；也比喻心理包袱	3-21
+invent / devise	invent	v	創造前所未有的東西	3-21
+invent / devise	devise	v	想出、設計出方法或計畫	4-03
+ditch / junk / scrap	ditch	n	溝渠	3-21
+ditch / junk / scrap	junk	n	無用的雜物	3-22
+ditch / junk / scrap	scrap	n	零碎的小片、廢料	5-14
+dip / soak	dip	v	短暫浸一下、蘸一下	3-22
+dip / soak	soak	v	浸泡較久，使吸飽水	5-15
+erase / undo	erase	v	擦掉文字、痕跡、記錄	3-22
+erase / undo	undo	v	撤銷先前動作或效果	5-21
+pity / sympathy / compassion	pity	n	同情與惋惜，常帶可憐對方的意味	3-23
+pity / sympathy / compassion	sympathy	n	理解對方感受、表示慰問。	4-08
+pity / sympathy / compassion	compassion	n	對受苦者的關懷，並想幫忙。	5-25
+rotten / corrupt	rotten	a	（食物）腐爛；比喻爛透、腐敗	3-23
+rotten / corrupt	corrupt	a	人、制度貪腐、墮落	5-13
+teenage / juvenile / adolescent	teenage	a	13–19 歲的，口語	3-24
+teenage / juvenile / adolescent	juvenile	a	未成年的，常用於法律或帶貶義	5-17
+teenage / juvenile / adolescent	adolescent	a	正處於青春期的	5-17
+bacteria / germ	bacteria	n	細菌（複數，單數 bacterium）	3-24
+bacteria / germ	germ	n	口語的病菌、致病微生物。	4-21
+bay / gulf	bay	n	海岸線凹入形成的海灣，規模較小。	3-24
+bay / gulf	gulf	n	規模較大的海灣	4-06
+obtain / acquire / secure / gain / …	@關鍵字		取得、獲得、達成（不只 obtain / acquire / gain）	
+obtain / acquire / secure / gain / …	obtain		經由努力、程序或正式管道取得，語氣較正式。	4-01
+obtain / acquire / secure / gain / …	acquire		逐漸取得、學會或累積，常搭配技能、知識、習慣、資產。	4-01
+obtain / acquire / secure / gain / …	secure		成功取得或確保，常有經過努力、競爭或安排的意味。	4-05
+obtain / acquire / secure / gain / …	gain	v	獲得或增加；常搭配experience、confidence、support、weight。	補充
+obtain / acquire / secure / gain / …	procure	v	設法取得、採購，正式且常暗示需要特別安排。	補充
+establish / institute / found / set up / …	@關鍵字		建立、設立、創立、實施	
+establish / institute / found / set up / …	establish		建立穩固、長期的制度、組織、關係或事實。	4-01
+establish / institute / found / set up / …	institute		正式設立制度、政策或程序；也可作名詞指機構。	5-04
+establish / institute / found / set up / …	found	v	創立機構、學校、公司或城市。	補充
+establish / institute / found / set up / …	set up	phr	設立、架設；較日常。	補充
+establish / institute / found / set up / …	form	v	形成、組成；可指團體、習慣、想法。	補充
+establish / institute / found / set up / …	enact	v	正式制定法律或規定；也可指扮演角色。	補充
+obtain / acquire / get / gain / …	@關鍵字		取得、獲得	
+obtain / acquire / get / gain / …	obtain		經由努力、程序或正式管道取得，語氣較正式。	4-01
+obtain / acquire / get / gain / …	acquire		逐漸取得、學會或累積，常用於技能、知識、資產。	4-01
+obtain / acquire / get / gain / …	get	v	最一般、最口語的「得到」。	補充
+obtain / acquire / get / gain / …	gain	v	獲得或增加，常搭配experience、knowledge、confidence、weight。	補充
+obtain / acquire / get / gain / …	attain	v	經努力達到某個目標、地位或水準。	補充
+equipment / gear	equipment	n	完成工作所需的設備（不可數）。	4-01
+equipment / gear	gear	n	特定活動的整套裝備	4-03
+status / position	@關鍵字		情況、環境、條件：circumstance / situation / condition	
+status / position	@關鍵字		情況、處境、條件	
+status / position	status		地位、身分、進度或目前狀態，常用於制度或正式情境。	4-02
+status / position	position	n	處境、立場、位置；需看上下文。	補充
+assurance / guarantee	assurance	n	口頭保證、確信、自信。	4-02
+assurance / guarantee	guarantee	n	明確承諾必定做到；也指產品保固	4-16
+consist of / compose / constitute / comprise	@關鍵字		組成、包含、構成	
+consist of / compose / constitute / comprise	consist of	phr	由......組成；不可用被動式 be consisted of。	4-02
+consist of / compose / constitute / comprise	compose		組成；常見 A is composed of B。	4-06
+consist of / compose / constitute / comprise	constitute		構成、組成；某部分足以形成整體或某種身分。	4-07
+consist of / compose / constitute / comprise	comprise		由若干部分組成；主詞通常是整體。	5-09
+oppose / disapprove	oppose	v	反對某人、計畫、政策（及物動詞）。	4-03
+oppose / disapprove	disapprove	v	不贊成（常接 of），語氣較委婉	5-16
+attraction / temptation	attraction	n	吸引力；吸引人的事物；愛慕。	4-03
+attraction / temptation	temptation	n	誘惑，暗示很吸引人但可能不該做。	5-11
+investigation / inspection / inquiry/enquiry / probe / …	@關鍵字		調查、研究、問卷：investigation / survey	
+investigation / inspection / inquiry/enquiry / probe / …	investigation		調查、偵查；通常為了查明真相、原因或責任，常涉及問題、事件或犯罪。 - conduct an investigation：進行調查	4-04
+investigation / inspection / inquiry/enquiry / probe / …	inspection		檢查、視察；重點在確認是否符合標準或有無問題。	4-04
+investigation / inspection / inquiry/enquiry / probe / …	inquiry/enquiry	n	詢問、調查；正式查詢或調查某事。	5-09
+investigation / inspection / inquiry/enquiry / probe / …	probe	n	深入調查、探查；常用於事件、醜聞或問題，語氣較有追查意味。	補充
+investigation / inspection / inquiry/enquiry / probe / …	audit	n	審計、稽核；正式檢查帳目、流程或是否符合法規。	補充
+investigation / inspection / inquiry/enquiry / probe / …	examination	n	檢查、檢驗、考試；依上下文決定。	補充
+preserve / conserve	@關鍵字		保存、維持、保留、支撐	
+preserve / conserve	preserve		保護某物，使其維持原狀或免於損壞、消失。	4-04
+preserve / conserve	@備註		conserve 偏向節約、管理資源；preserve 偏向保護並維持原貌。	
+preserve / conserve	conserve	v	節約使用或保護有限資源、自然環境。	補充
+impact / sway / influence / effect / …	@關鍵字		影響、效果、效應：impact / influence / effect	
+impact / sway / influence / effect / …	@關鍵字		影響、效果	
+impact / sway / influence / effect / …	impact		重大或明顯的影響；可作名詞或動詞。have an impact on。	4-04
+impact / sway / influence / effect / …	sway		影響、左右某人的判斷或決定。	4-20
+impact / sway / influence / effect / …	influence	n	影響力；也可作動詞，常指逐漸影響想法、行為或決定。	補充
+impact / sway / influence / effect / …	effect	n	效果、結果、影響；常作名詞。have an effect on。	補充
+impact / sway / influence / effect / …	affect	v	影響；通常作動詞。affect someone's decision。	補充
+impact / sway / influence / effect / …	shape	v	塑造、深刻影響發展或態度。	補充
+impact / sway / influence / effect / …	bearing	n	關聯、影響；常見 have a bearing on。	補充
+impact / sway / influence / effect / …	@備註		impact 常讓人想到較強烈、顯著的影響；influence 可較緩慢、間接；effect 是較中性的結果或作用。	
+financial / fiscal	financial	a	泛指金錢、財務、金融。	4-04
+financial / fiscal	fiscal	a	與政府收支、稅收、財政年度有關。	5-23
+assign / appoint	assign	v	分派工作、任務、責任給人。	4-04
+assign / appoint	appoint	v	正式任命某人擔任職位	4-06
+distinguished / outstanding	distinguished	a	因成就或地位而傑出、著名。	4-04
+distinguished / outstanding	outstanding	a	表現特別出色	4-11
+rejection / refusal / denial	rejection	n	拒絕接受人、提案或申請。	4-04
+rejection / refusal / denial	refusal	n	拒絕做某事或給予某物。	4-16
+rejection / refusal / denial	denial	n	否認事實；也指拒絕給予	5-07
+consequence / outcome / implication / repercussion	@關鍵字		影響、效果、效應：impact / influence / effect	
+consequence / outcome / implication / repercussion	@關鍵字		影響、效果	
+consequence / outcome / implication / repercussion	consequence		後果，強調某事所造成的結果，常帶負面意味。	4-05
+consequence / outcome / implication / repercussion	outcome		結果，強調過程最後產生什麼。	4-12
+consequence / outcome / implication / repercussion	implication		潛在影響、含意；常指某事可能代表或導致的事情。	5-07
+consequence / outcome / implication / repercussion	repercussion	n	連鎖反應、後續負面影響。	補充
+consequence / outcome / implication / result / …	@關鍵字		後果、結果、影響	
+consequence / outcome / implication / result / …	consequence		由某行為或情況導致的結果，常暗示重要或負面的後果。	4-05
+consequence / outcome / implication / result / …	outcome		某過程、行動或事件最後產生的結果。	4-12
+consequence / outcome / implication / result / …	implication		某事所暗示或可能帶來的影響、含意；不一定直接明說。	5-07
+consequence / outcome / implication / result / …	result	n	結果；最中性、最廣泛。	補充
+consequence / outcome / implication / result / …	repercussion	n	間接、延續性的影響，常指負面後果。	補充
+consequence / outcome / implication / result / …	ramification	n	複雜且可能連鎖發生的後果，常用複數。	補充
+consequence / outcome / implication / result / …	aftermath	n	重大事件（尤其災難、衝突）之後的局面。	補充
+consequence / outcome / implication / result / …	upshot	n	最後結果、要點，較口語。	補充
+inadequate / inappropriate	inadequate	a	不足的（數量、能力、品質不夠）。	4-05
+inadequate / inappropriate	inappropriate	a	不適合特定場合，重點不在不夠。	4-05
+revolutionary / innovative	revolutionary	a	徹底改變的、革命性的	4-05
+revolutionary / innovative	innovative	a	有新意、採用新方法的。	5-01
+website / site	website	n	由許多網頁組成的網站（專指網路）。	4-05
+website / site	site	n	簡稱網站；更常指地點、場址	4-07
+option / alternative	option	n	可供挑選的選項（可有很多個）。	4-05
+option / alternative	alternative	n	可替代原方案的另一個選擇	4-19
+intensive / thorough	intensive	a	密集的、強度高的、投入大量資源。	4-06
+intensive / thorough	thorough	a	全面、仔細、不遺漏細節。	4-11
+competition / competitor / contest / rival	competition	n	競爭、比賽	4-06
+competition / competitor / contest / rival	competitor	n	參與競爭的人或公司。	4-06
+competition / competitor / contest / rival	contest	n	有規則、有勝負的比賽	4-14
+competition / competitor / contest / rival	rival	n	主要的競爭對手	5-22
+resolution / determination	resolution	n	決心、決議（下定的決定）	4-06
+resolution / determination	determination	n	堅定的決心與毅力。	4-06
+constitute / launch / initiate / implement	@關鍵字		建立、設立、創立、實施	
+constitute / launch / initiate / implement	constitute		構成、組成；也可指正式設立。	4-07
+constitute / launch / initiate / implement	launch		推出或啟動新計畫、產品、活動。	4-11
+constitute / launch / initiate / implement	initiate		開始某程序、行動或討論，較正式。	5-08
+constitute / launch / initiate / implement	implement		把計畫、政策或決定付諸實行。	5-20
+cooperation / collaboration	cooperation	n	為共同目標互相配合、合作。	4-07
+cooperation / collaboration	collaboration	n	為共同成果協作，多用於研究、創作、專案。	5-23
+overcome / conquer	overcome	v	克服困難、恐懼、問題。	4-07
+overcome / conquer	conquer	v	征服對手、土地；戰勝強烈情緒。	4-21
+fundamental / elementary / radical	fundamental	a	根本、基礎且重要的	4-08
+fundamental / elementary / radical	elementary	a	初級的、入門的、簡單的。	4-17
+fundamental / elementary / radical	radical	a	根本性的、徹底的；激進的	5-14
+impression / notion / perspective / viewpoint	impression	n	留下的印象；初步的看法。	4-08
+impression / notion / perspective / viewpoint	notion	n	想法、概念，有時模糊或不成熟。	5-02
+impression / notion / perspective / viewpoint	perspective	n	看事情的角度；透視（畫法）	5-06
+impression / notion / perspective / viewpoint	viewpoint	n	個人立場、看法、觀點。	5-09
+primitive / prime / elementary / primary / …	@關鍵字		原始、首要、主要：primitive / prime / primary	
+primitive / prime / elementary / primary / …	primitive		原始的、早期的、未發展成熟的；也可指基本、簡陋的。 - primitive tools：原始工具	4-09
+primitive / prime / elementary / primary / …	prime		首要的、最重要的；也可指全盛時期、質量最好的。 - the prime reason：主要原因 - in one's prime：在某人的全盛時期	4-09
+primitive / prime / elementary / primary / …	elementary		基本的、初級的；常指基礎教育或入門程度。	4-17
+primitive / prime / elementary / primary / …	primary	a	主要的、首要的；也可指初級的、最初階段的。 - primary education：初等教育 - primary source：第一手資料	補充
+primitive / prime / elementary / primary / …	principal	a	主要的、首要的	補充
+primitive / prime / elementary / primary / …	primordial	a	原始的、最初形成的，較正式，常見於科學或學術語境。	補充
+primitive / prime / elementary / primary / …	primal	a	原始本能的、根本的，常形容情緒或衝動。	補充
+primitive / prime / elementary / primary / …	@備註		prime / primary / principal 都可表示「主要」，但搭配不同；primitive 通常強調發展階段早或技術簡陋。	
+interpret / translate / render	interpret	v	當場口譯；也指解釋、詮釋	4-09
+interpret / translate / render	translate	v	把語言轉成另一種，多指筆譯	4-09
+interpret / translate / render	render	v	翻譯（較正式、文學）；也指使成為	5-06
+regarding / concerning	regarding	prep	關於，較常見、較直接	4-09
+regarding / concerning	concerning	prep	關於，稍正式	4-15
+limitation / disadvantage	limitation	n	限制；能力或範圍上的局限（常用複數）。	4-10
+limitation / disadvantage	disadvantage	n	相較之下的不利之處、缺點。	4-14
+predict / forecast	predict	v	依跡象或知識預測未來（泛用）。	4-10
+predict / forecast	forecast	v	預報（天氣、經濟、趨勢）	4-10
+funeral / burial	funeral	n	葬禮、喪葬儀式（整個儀式）。	4-11
+funeral / burial	burial	n	埋葬的行為、下葬。	5-17
+entertainment / recreation / amusement	entertainment	n	娛樂活動、節目、娛樂產業。	4-11
+entertainment / recreation / amusement	recreation	n	為放鬆恢復精力的休閒活動。	4-14
+entertainment / recreation / amusement	amusement	n	逗人開心的樂趣、消遣。	4-19
+delicate / elaborate	delicate	a	脆弱、精細，需小心處理。	4-11
+delicate / elaborate	elaborate	a	設計繁複精巧的	5-06
+magnificent / extraordinary	magnificent	a	宏偉、壯麗，令人讚嘆。	4-12
+magnificent / extraordinary	extraordinary	a	超乎尋常、不平凡（好壞皆可）。	5-04
+peculiar / distinctive	peculiar	a	奇怪的；也指某人或某地特有的	4-12
+peculiar / distinctive	distinctive	a	有明顯特色、容易辨認，不帶負面。	5-01
+context / scenario / setting / environment / …	@關鍵字		情況、環境、條件：circumstance / situation / condition	
+context / scenario / setting / environment / …	@關鍵字		情況、處境、條件	
+context / scenario / setting / environment / …	context		背景、上下文；幫助理解某事的周遭資訊。	4-13
+context / scenario / setting / environment / …	scenario		可能發生的情境、設想的局面；常用於規劃或推演。	5-02
+context / scenario / setting / environment / …	setting		背景、環境、場景；常用於故事、事件或活動發生的地方與時間。	5-03
+context / scenario / setting / environment / …	environment	n	環境；可指自然環境、工作環境或成長環境。	補充
+context / scenario / setting / environment / …	case	n	案例、個案、情況；常用於特定例子或法律案件。	補充
+depression / recession	depression	n	嚴重而長期的經濟蕭條（如大蕭條）	4-13
+depression / recession	recession	n	較輕的經濟衰退、不景氣	5-20
+rebel / traitor	rebel	n	反抗者、叛亂者	4-13
+rebel / traitor	traitor	n	背叛國家、團體或信任的人。	5-14
+respectable / honorable	respectable	a	符合社會標準、體面的。	4-14
+respectable / honorable	honorable	a	品德高尚、正直的。	5-23
+obstacle / disability	obstacle	n	阻礙進展的障礙（事或物）。	4-14
+obstacle / disability	disability	n	身心功能上的障礙、殘疾。	4-16
+grave / tomb	grave	n	墳墓（地下）	4-15
+grave / tomb	tomb	n	有建築結構的墓穴、墓室。	4-15
+adopt / foster	adopt	v	正式收養，成為法律上的子女	4-15
+adopt / foster	foster	v	寄養，暫時照顧他人孩子（不改變法律關係）	5-16
+suspicious / dubious / skeptical / questionable	@關鍵字		可疑、懷疑、不確定	
+suspicious / dubious / skeptical / questionable	suspicious		覺得某人或某事可疑；也可形容引起懷疑的事物。	4-16
+suspicious / dubious / skeptical / questionable	dubious	a	可疑的、不太可信的；也可指猶豫不決的。	補充
+suspicious / dubious / skeptical / questionable	skeptical	a	抱持懷疑態度，不輕易相信主張或證據。	補充
+suspicious / dubious / skeptical / questionable	questionable	a	有問題、值得懷疑的；常暗示不妥或不可靠。	補充
+genius / prodigy	genius	n	天才、非凡的天賦（不限年齡）。	4-16
+genius / prodigy	prodigy	n	年紀很小就展現才能的神童。	5-22
+fatal / deadly	fatal	a	致命的、無可挽回的	4-16
+fatal / deadly	deadly	a	可能致命的	5-03
+instinct / intuition	instinct	n	天生的本能反應、直覺。	4-17
+instinct / intuition	intuition	n	不經推理而直覺得出的判斷。	4-21
+memorable / unforgettable	memorable	a	值得記住、令人印象深刻。	4-17
+memorable / unforgettable	unforgettable	a	語氣更強，難以忘懷。	5-22
+prosper / thrive	prosper	v	個人、企業、國家繁榮成功。	4-17
+prosper / thrive	thrive	v	蓬勃成長；人、動植物適應良好。	5-18
+disguise / conceal / obscure / hide / …	@關鍵字		隱藏、掩蓋、遮蔽	
+disguise / conceal / obscure / hide / …	disguise		改變外觀以掩飾真實身分或本質。	4-18
+disguise / conceal / obscure / hide / …	conceal		刻意隱瞞資訊或物品，較正式。	5-11
+disguise / conceal / obscure / hide / …	obscure		使模糊、難以看清或理解；也可指冷僻、不知名的。	5-15
+disguise / conceal / obscure / hide / …	hide	v	隱藏；最一般。	補充
+disguise / conceal / obscure / hide / …	mask	v	掩蓋真相、情緒或問題，使其不易被察覺。	補充
+disguise / conceal / obscure / hide / …	cover up	phr	掩蓋錯誤、醜聞或事實，常帶有刻意隱瞞的意味。	補充
+disguise / conceal / obscure / hide / …	suppress	v	壓制、阻止資訊、情緒、反抗或活動表現出來。	補充
+disguise / conceal / obscure / hide / …	withhold	v	刻意不提供、不透露某資訊或物品。	補充
+thoughtful / considerate	thoughtful	a	體貼周到	4-19
+thoughtful / considerate	considerate	a	顧及他人感受、替人著想。	5-23
+telegraph / telegram	telegraph	n	電報系統、電報機	4-19
+telegraph / telegram	telegram	n	一封電報、電報訊息。	4-19
+broke / penniless	broke	a	口語，身無分文。	4-21
+broke / penniless	penniless	a	較正式，完全沒有錢。	4-21
+monitor / oversee	@關鍵字		觀察、檢查、仔細察看	
+monitor / oversee	monitor		持續觀察變化或進展。	4-24
+monitor / oversee	oversee		監督某項工作或流程，重點是管理與確保進行。	5-24
+overthrow / overturn	overthrow	v	推翻政府、統治者、制度。	4-24
+overthrow / overturn	overturn	v	推翻判決、決定	5-21
+stock / equity	stock	n	股票、存貨	5-01
+stock / equity	equity	n	股權、資產淨值	5-24
+perception / insight	perception	n	感知、對事物的理解方式。	5-01
+perception / insight	insight	n	對複雜事物深入清楚的洞察。	5-07
+executive / administrative	executive	a	執行的、行政的	5-02
+executive / administrative	administrative	a	行政管理事務方面的。	5-04
+submit / yield	submit	v	屈服、順從（對壓力或權威）	5-02
+submit / yield	yield	v	讓步、屈服	5-02
+attorney/lawyer / counsel / solicitor / barrister	@關鍵字		顧問、諮詢者、法律顧問：adviser / consultant / counselor	
+attorney/lawyer / counsel / solicitor / barrister	attorney/lawyer	n	律師；指具有法律執業資格、可提供法律服務或代理當事人的專業人士（各地制度不同）。	5-03
+attorney/lawyer / counsel / solicitor / barrister	counsel		法律顧問／律師；也可指建議、忠告。法律用語中常指代表當事人的律師。 - legal counsel：法律顧問／法律團隊 - in-house counsel：公司內部法律部門	5-14
+attorney/lawyer / counsel / solicitor / barrister	solicitor	n	英格蘭及部分普通法司法管轄區的律師類別，職務與制度依地區而異。	補充
+attorney/lawyer / counsel / solicitor / barrister	barrister	n	英格蘭及部分普通法司法管轄區主要從事出庭辯護的律師類別。	補充
+attorney/lawyer / counsel / solicitor / barrister	@備註		為什麼法律顧問不一定叫 consultant？ consultant 強調受聘提供專業建議或改善方案，並不表示此人是律師或具有法律執業資格。法律領域慣用legal adviser、legal counsel；若要指具律師資格的法律專業人士，通常用lawyer / attorney（依地區而異）。legal consultant 也存在，但不應把它當成所有「法律顧問」的固定翻譯。	
+derive / garner / reap	@關鍵字		取得、獲得、達成（不只 obtain / acquire / gain）	
+derive / garner / reap	derive		從來源取得、衍生；derive A from B。	5-04
+derive / garner / reap	garner	v	逐漸收集或贏得支持、注意、讚譽等，較正式。	補充
+derive / garner / reap	reap	v	收穫（努力或行動帶來的成果）；常見reap the benefits/rewards。	補充
+suspend / disrupt	suspend	v	暫停、中斷（活動、服務）	5-04
+suspend / disrupt	disrupt	v	打亂、干擾正常運作。	5-24
+boundless / infinite	boundless	a	沒有明顯界限、無窮無盡（常形容精力、熱情）。	5-06
+boundless / infinite	infinite	a	數量、空間理論上無限，偏抽象或數學。	5-11
+embrace / incorporate / include / contain / …	@關鍵字		組成、包含、構成	
+embrace / incorporate / include / contain / …	embrace		包含、涵蓋（某範圍）；也可指欣然接受。	5-08
+embrace / incorporate / include / contain / …	incorporate		把某物納入整體、制度或設計之中。	5-24
+embrace / incorporate / include / contain / …	include	v	把某物列入整體之中，常表示所列項目只是其中一部分。	補充
+embrace / incorporate / include / contain / …	contain	v	包含或容納；不一定表示所有部分。	補充
+embrace / incorporate / include / contain / …	encompass	v	涵蓋廣泛範圍或多個面向，較正式。	補充
+utilize / use / employ / apply / …	@關鍵字		使用、利用、善用：utilize / use / take advantage of / make use of	
+utilize / use / employ / apply / …	@關鍵字		使用、利用	
+utilize / use / employ / apply / …	utilize		利用、運用；較正式，常暗示有效運用某資源或方法。不是所有use 都需要換成 utilize。	5-08
+utilize / use / employ / apply / …	use	v	使用；最一般、最自然的動詞。	補充
+utilize / use / employ / apply / …	employ	v	使用某方法、技巧或工具；也可表示僱用。	補充
+utilize / use / employ / apply / …	apply	v	應用知識、規則或方法。	補充
+utilize / use / employ / apply / …	make use of	phr	利用、使用；比 use 稍正式或更強調把某物拿來使用。	補充
+supervise / oversee	supervise	v	直接監督工作過程、指導他人。	5-09
+supervise / oversee	oversee	v	負責監督整體計畫或活動，層級較高。	5-24
+comply with / conform to / compliance / abide by / …	@關鍵字		遵守、符合、依附	
+comply with / conform to / compliance / abide by / …	@關鍵字		遵守、符合規範：comply / conform	
+comply with / conform to / compliance / abide by / …	@關鍵字		遵守、符合	
+comply with / conform to / compliance / abide by / …	comply with	phr	遵守規定、要求或指示，正式。 - comply with the law：遵守法律	5-13
+comply with / conform to / compliance / abide by / …	conform to	phr	符合標準、規範或群體期待，強調一致。 - conform to social expectations：符合社會期待	5-13
+comply with / conform to / compliance / abide by / …	compliance		遵守、服從；常見於法律、醫療、公司規範。	5-24
+comply with / conform to / compliance / abide by / …	abide by	phr	遵守法律、協議、規則或決定。	補充
+comply with / conform to / compliance / abide by / …	adhere to	phr	堅守規則、原則、信念；也可指黏附。	補充
+comply with / conform to / compliance / abide by / …	conformity	n	遵從、一致；也可指從眾。	補充
+exploit / take advantage of / capitalize on / leverage / …	@關鍵字		使用、利用、善用：utilize / use / take advantage of / make use of	
+exploit / take advantage of / capitalize on / leverage / …	@關鍵字		使用、利用	
+exploit / take advantage of / capitalize on / leverage / …	exploit		充分利用；用於資源或機會時可能中性，但用在人身上常帶剝削意味。	5-14
+exploit / take advantage of / capitalize on / leverage / …	take advantage of	phr	善用機會／資源；但也可表示趁人之危、占便宜，需看受詞與語境。	補充
+exploit / take advantage of / capitalize on / leverage / …	capitalize on	phr	利用有利機會以取得好處。	補充
+exploit / take advantage of / capitalize on / leverage / …	leverage	v	借助某種優勢或資源以取得更好結果，商業語境常見。	補充
+exploit / take advantage of / capitalize on / leverage / …	harness	v	善用並掌控某種力量、資源或潛能，常見於科技、能源與自然力量。	補充
+exploit / take advantage of / capitalize on / leverage / …	draw on	phr	利用已有的知識、經驗或資源。	補充
+exploit / take advantage of / capitalize on / leverage / …	@備註		注意：take advantage of a person 常有「利用某人」的負面意思；take advantage of an opportunity 則通常是「把握機會」。	
+creek / canal / stream / brook / …	@關鍵字		小溪、河流與水道：creek / river	
+creek / canal / stream / brook / …	creek		小溪、小河；美式英文常指較小的天然水道。英式英文也可能指海灣或小型入海口。	5-14
+creek / canal / stream / brook / …	canal		運河，通常是人工開鑿的水道。	5-18
+creek / canal / stream / brook / …	stream	n	溪流、小河；比 river 小，泛指流動的水道。	補充
+creek / canal / stream / brook / …	brook	n	小溪，較文學或英式語感。	補充
+creek / canal / stream / brook / …	river	n	河流，通常比 creek / stream 大。	補充
+creek / canal / stream / brook / …	tributary	n	支流，流入較大河流的水道。	補充
+creek / canal / stream / brook / …	channel	n	水道、航道；也可指頻道、管道。	補充
+creek / canal / stream / brook / …	waterway	n	水路、水道，泛稱可供水流或船隻通行的路線。	補充
+prejudice / bias	prejudice	n	對某人或群體未經了解的偏見	5-16
+prejudice / bias	bias	n	判斷或做法的偏向、不客觀	5-22
+discourse / thesis	discourse	n	較長的正式論述；也指論文	5-23
+discourse / thesis	thesis	n	學術論文；文章的核心論點	5-24
+hinder / impede / obstruct / thwart / …	@關鍵字		限制、約束、阻止	
+hinder / impede / obstruct / thwart / …	hinder	v	妨礙進展，使事情變慢或更困難。	補充
+hinder / impede / obstruct / thwart / …	impede	v	阻礙進程或移動，較正式。	補充
+hinder / impede / obstruct / thwart / …	obstruct	v	堵住道路、通道或流程；也可指妨礙。	補充
+hinder / impede / obstruct / thwart / …	thwart	v	挫敗某人的計畫或企圖。	補充
+hinder / impede / obstruct / thwart / …	preclude	v	使某事不可能發生；正式用語。	補充
+within / inside / under	@關鍵字		介系詞與位置／時間概念：within / among / upon / during	
+within / inside / under	within	prep	在某範圍、界線或期限之內。 - within the city：在城市範圍內 - within two weeks：在兩週之內	補充
+within / inside / under	inside	prep	在內部；可指具體空間，也可指某範圍內。	補充
+within / inside / under	under	prep	在下方；也可表示受某規則、壓力或狀態影響。	補充
+among / between / amid/amidst / upon	@關鍵字		介系詞與位置／時間概念：within / among / upon / during	
+among / between / amid/amidst / upon	among	prep	在三者或三者以上之中；也可表示某群體之間。 - among the students：在學生之中	補充
+among / between / amid/amidst / upon	between	prep	通常指兩者之間；也可用於多個明確、個別的對象之間。 - between two buildings：在兩棟建築之間	補充
+among / between / amid/amidst / upon	amid/amidst	prep	在......之中，常指某種情況或混亂環境中，較正式。 - amid growing concerns：在日益增加的憂慮之中	補充
+among / between / amid/amidst / upon	upon	prep	較正式的 on；也常用於固定搭配，表示一......就......。 - upon arrival：一抵達 - depend upon：依賴	補充
+during / throughout	@關鍵字		介系詞與位置／時間概念：within / among / upon / during	
+during / throughout	during	prep	在某段事件或期間之中，後面接名詞。 - during the meeting：在會議期間	補充
+during / throughout	throughout	prep	貫穿整段期間或整個範圍。 - throughout the year：全年	補充
+during / throughout	@備註		during + 名詞；while + 子句：不要寫成 during I was studying。	

@@ -1,0 +1,727 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>L3–L5 單字分類（可上傳題庫）</title>
+<meta name="theme-color" content="#0c0c0c">
+<!-- 2026-12-07 重新發佈以顯示卡片，功能未變 -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="單字分類">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&amp;family=Source+Serif+4:wght@400;600;700&amp;display=swap">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#0c0c0c;-webkit-text-size-adjust:100%}
+#app{position:fixed;inset:0}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+input{border-radius:0}
+input::placeholder{color:#9a9a9a}
+main{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+a{color:#9dbdf0}a:hover{color:#c5d9f8}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="tpl">
+<div style="width:100%;max-width:600px;height:100%;margin:0 auto;box-sizing:border-box;display:flex;flex-direction:column;background:#0c0c0c;color:#f2f2f2;font-family:'Noto Sans TC',sans-serif;overflow:hidden">
+  <div style="display:flex;gap:8px;padding:calc(env(safe-area-inset-top, 0px) + 12px) 17px 0">
+    <label style="flex:1;min-width:0;height:44px;box-sizing:border-box;display:flex;align-items:center;gap:12px;padding:0 13px;background:#171717;border:1px solid #333">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#bbb" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="7"></circle><path d="M16 16l5 5"></path></svg>
+      <input type="search" aria-label="搜尋英文或中文" placeholder="搜尋英文或中文" value="{{q}}" onChange="{{onSearch}}" style="flex:1;min-width:0;background:none;border:0;outline:0;color:#f2f2f2;font:inherit;font-size:16px">
+    </label>
+    <div style="position:relative;flex:none;height:44px;box-sizing:border-box;display:flex;background:#171717;border:1px solid #333">
+    <button aria-label="{{eyeLabel}}" onClick="{{toggleHide}}" style="width:42px;height:42px;box-sizing:border-box;flex:none;display:flex;align-items:center;justify-content:center;background:transparent;border:0">
+      <svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#e8e8e8" stroke-width="1.7" stroke-linecap="round"><path d="M2 12s3.600-6.500 10-6.500S22 12 22 12s-3.600 6.500-10 6.500S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle><sc-if value="{{hide}}" hint-placeholder-val="{{true}}"><path d="M4 3l16 18"></path></sc-if></svg>
+    </button>
+      <sc-if value="{{isSpell}}" hint-placeholder-val="{{false}}">
+        <svg aria-hidden="true" width="14" height="42" viewBox="0 0 14 42" style="flex:none;display:block;margin:0 -2px"><path d="M12 4L2 38" stroke="#555" stroke-width="1.4" stroke-linecap="round" fill="none"></path></svg>
+        <button aria-label="隱藏詞性變化" aria-pressed="{{noVarOn}}" onClick="{{toggleNoVar}}" style="width:42px;height:42px;box-sizing:border-box;flex:none;display:flex;align-items:center;justify-content:center;background:transparent;border:0">
+          <svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="{{noVarStroke}}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="12" r="2.200"></circle><circle cx="18" cy="6" r="2.200"></circle><circle cx="18" cy="18" r="2.200"></circle><path d="M8.200 11.200L15.800 6.800M8.200 12.800l7.600 4.400"></path><sc-if value="{{noVarOn}}" hint-placeholder-val="{{false}}"><path d="M4 3l16 18"></path></sc-if></svg>
+        </button>
+      </sc-if>
+    </div>
+  </div>
+  <div style="display:flex;margin:16px 0 0;padding:0 17px;height:47px;box-sizing:border-box;border-bottom:1px solid #383838">
+    <sc-for list="{{levels}}" as="l" hint-placeholder-count="4">
+      <button aria-pressed="{{l.on}}" onClick="{{l.pick}}" style="width:56px;flex:none;height:46px;text-align:center;font-family:'Source Serif 4','Noto Sans TC',serif;font-size:19px;font-weight:600;color:{{l.color}};border-bottom:2px solid {{l.line}};margin-bottom:-1px">{{l.label}}</button>
+    </sc-for>
+    <div style="flex:1;min-width:0"></div>
+    <button aria-label="新增題庫" onClick="{{openUpload}}" style="flex:none;align-self:center;width:44px;height:44px;transform:translate(0px,-6px);box-sizing:border-box;display:flex;align-items:center;justify-content:center;background:#171717;border:1px solid #333;color:#e8e8e8"><svg aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" style="display:block"><path d="M12 6v12M6 12h12"></path></svg></button>
+  </div>
+  <sc-if value="{{custom}}">
+    <div style="flex:none;margin:8px 17px 0;padding:6px 12px;border:1px solid #2f4a36;background:#0f1a13;color:#a9d6b6;font-size:13px;line-height:22px;display:flex;align-items:center;gap:10px"><span style="flex:1;min-width:0">{{customMsg}}</span><button onClick="{{resetUpload}}" style="flex:none;color:#e8e8e8;text-decoration:underline;font-size:13px">還原</button></div>
+  </sc-if>
+  <sc-if value="{{uploadMsg}}">
+    <div style="flex:none;margin:8px 17px 0;padding:6px 12px;border:1px solid #8a6d3b;background:#2a2212;color:#f0d9a8;font-size:13px;line-height:22px;overflow-wrap:anywhere">{{uploadMsg}}</div>
+  </sc-if>
+  <sc-if value="{{ttsOpen}}">
+    <div style="flex:none;margin:8px 17px 0;padding:10px 12px;border:1px solid #333;background:#171717;font-size:13px;line-height:22px;color:#d4d4d4">
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+        <span style="color:#9a9a9a">聲音</span>
+        <sc-for list="{{sources}}" as="so">
+          <button onClick="{{so.pick}}" style="padding:2px 12px;border:1px solid {{so.line}};color:{{so.color}}">{{so.label}}</button>
+        </sc-for>
+      </div>
+      <sc-if value="{{showSys}}">
+      <div style="display:flex;align-items:center;gap:8px;margin-top:8px">
+        <span style="color:#9a9a9a">語速</span>
+        <sc-for list="{{rates}}" as="rt">
+          <button onClick="{{rt.pick}}" style="padding:2px 12px;border:1px solid {{rt.line}};color:{{rt.color}}">{{rt.label}}</button>
+        </sc-for>
+      </div>
+      </sc-if>
+      <div style="margin-top:8px;color:#9a9a9a;overflow-wrap:anywhere">{{ttsNote}}</div>
+      <sc-if value="{{showSys}}">
+      <div style="max-height:190px;overflow-y:auto;margin-top:6px">
+        <sc-for list="{{voices}}" as="vo">
+          <button onClick="{{vo.pick}}" style="display:flex;align-items:baseline;gap:8px;width:100%;box-sizing:border-box;padding:7px 0;border-bottom:1px solid #2a2a2a;color:{{vo.color}}"><span style="flex:1;min-width:0;overflow-wrap:anywhere">{{vo.name}}</span><span style="flex:none;font-size:12px;color:{{vo.tagColor}}">{{vo.tag}}</span></button>
+        </sc-for>
+      </div>
+      </sc-if>
+    </div>
+  </sc-if>
+  <sc-if value="{{problem}}">
+    <button onClick="{{toggleProblems}}" style="flex:none;margin:8px 17px 0;padding:8px 12px;border:1px solid #8a6d3b;background:#2a2212;color:#f0d9a8;font-size:13px;line-height:20px">{{problem}}</button>
+    <sc-if value="{{showProblems}}">
+      <div style="flex:none;max-height:40%;overflow-y:auto;margin:0 17px;padding:8px 12px;border:1px solid #8a6d3b;border-top:0;font-size:12px;line-height:19px;color:#e6d3ab">
+        <sc-for list="{{problems}}" as="e"><div style="padding:3px 0;overflow-wrap:anywhere">{{e}}</div></sc-for>
+      </div>
+    </sc-if>
+  </sc-if>
+  <main ref="{{scroller}}" style="flex:1;min-height:0;overflow-y:auto;padding:4px 17px 24px">
+    <sc-for list="{{groups}}" as="g" hint-placeholder-count="5">
+      <sc-if value="{{g.heading}}" hint-placeholder-val="{{false}}">
+        <h2 style="margin:0;padding:18px 0 4px;font-size:12px;font-weight:400;color:#9a9a9a">{{g.heading}}</h2>
+      </sc-if>
+      <button aria-expanded="{{g.open}}" onClick="{{g.toggle}}" style="width: calc(100% + 34px); margin: 0 -17px; box-sizing: border-box; min-height: 56px; display: flex; align-items: center; gap: 12px; padding: 8px 17px; color: {{g.fg}}; border-bottom: 1px solid {{g.edge}}; background: {{g.bg}}">
+        <span style="width:30px;flex:none;font-family:'Source Serif 4','Noto Sans TC',serif;font-size:17px;color:{{g.accent}}">{{g.no}}</span>
+        <span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;font-family:'Source Serif 4','Noto Sans TC',serif;font-size:18px;font-weight:400;line-height:1.45">
+          <span>{{g.title}}</span>
+        </span>
+        <span style="flex:none;font-family:'Source Serif 4','Noto Sans TC',serif;font-size:14px;color:{{g.muted}}">{{g.count}}</span>
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex:none;transform:{{g.turn}}"><path d="M9 4l8 8-8 8"></path></svg>
+      </button>
+      <sc-if value="{{g.open}}" hint-placeholder-val="{{false}}">
+        <sc-if value="{{g.note}}" hint-placeholder-val="{{false}}">
+          <div style="margin:0 -17px;padding:10px 23px;background:{{g.body}};font-family:'Source Serif 4','Noto Sans TC',sans-serif;font-size:14px;line-height:1.6;color:#b8b8b8;border-bottom:1px solid {{g.line}}">{{g.note}}</div>
+        </sc-if>
+        <sc-if value="{{g.hasHeads}}" hint-placeholder-val="{{false}}">
+          <div style="position:sticky;top:-4px;z-index:1;margin:0 -17px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#171717;border-bottom:1px solid {{g.line}};font-family:'Source Serif 4','Noto Sans TC',serif;font-size:15px;line-height:20px">
+            <span style="padding:9px 8px 9px 15px;color:#f2f2f2">{{g.headA}}</span>
+            <span style="padding:9px 8px 9px 15px;color:#f2f2f2;border-left:1px solid {{g.line}}">{{g.headB}}</span>
+          </div>
+        </sc-if>
+        <sc-for list="{{g.pairs}}" as="p" hint-placeholder-count="0">
+          <div style="margin:0 -17px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;background:{{g.body}};border-bottom:1px solid {{g.line}}">
+            <div style="min-width:0;display:flex;border-right:1px solid {{g.line}}">
+              <sc-if value="{{p.a.has}}" hint-placeholder-val="{{true}}">
+                <button onClick="{{p.a.reveal}}" style="opacity:{{p.a.dim}};display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;gap:1px;width:100%;box-sizing:border-box;padding:8px 8px 9px 15px">
+                  <span style="display:flex;align-items:flex-start;gap:6px;width:100%">
+                    <span style="flex:1;min-width:0;font-family:'Source Serif 4','Noto Sans TC',serif;font-size:18px;line-height:24px;overflow-wrap:anywhere"><span>{{p.a.p1}}</span><span>{{p.a.p2}}</span><span>{{p.a.p3}}</span></span>
+                    <sc-if value="{{p.a.canSay}}" hint-placeholder-val="{{true}}"><span role="button" aria-label="發音" onClick="{{p.a.say}}" style="display:inline-flex;align-items:center;justify-content:center;width:34px;height:30px;margin:-2px 0 -2px -4px;color:#9dbdf0"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.500v5h4l5 4v-13l-5 4z"></path><path d="M16.500 9a4 4 0 0 1 0 6M19 6.500a7.500 7.500 0 0 1 0 11"></path></svg></span></sc-if>
+                    <span style="flex:none;white-space:pre-line;text-align:right;line-height:24px;font-family:'Source Serif 4','Noto Sans TC',serif;font-size:12px;color:{{p.a.color}}">{{p.a.tag}}</span>
+                  </span>
+                  <span style="display:flex;gap:8px;font-family:'Source Serif 4','Noto Sans TC',serif;font-size:12px;line-height:17px;color:#929292"><span>{{p.a.pos}}</span></span>
+                  <sc-if value="{{p.a.show}}" hint-placeholder-val="{{true}}"><span style="font-family:'Source Serif 4','Noto Sans TC',sans-serif;font-size:13px;line-height:19px;color:#d4d4d4">{{p.a.zh}}</span></sc-if>
+                  <sc-if value="{{p.a.masked}}" hint-placeholder-val="{{false}}"><span style="font-size:12px;color:#8a8a8a;border:1px dashed #555;padding:0 12px;line-height:20px">顯示中文</span></sc-if>
+                </button>
+              </sc-if>
+            </div>
+            <div style="min-width:0;display:flex;">
+              <sc-if value="{{p.b.has}}" hint-placeholder-val="{{true}}">
+                <button onClick="{{p.b.reveal}}" style="opacity:{{p.b.dim}};display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;gap:1px;width:100%;box-sizing:border-box;padding:8px 8px 9px 15px">
+                  <span style="display:flex;align-items:flex-start;gap:6px;width:100%">
+                    <span style="flex:1;min-width:0;font-family:'Source Serif 4','Noto Sans TC',serif;font-size:18px;line-height:24px;overflow-wrap:anywhere"><span>{{p.b.p1}}</span><span>{{p.b.p2}}</span><span>{{p.b.p3}}</span></span>
+                    <sc-if value="{{p.b.canSay}}" hint-placeholder-val="{{true}}"><span role="button" aria-label="發音" onClick="{{p.b.say}}" style="display:inline-flex;align-items:center;justify-content:center;width:34px;height:30px;margin:-2px 0 -2px -4px;color:#9dbdf0"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.500v5h4l5 4v-13l-5 4z"></path><path d="M16.500 9a4 4 0 0 1 0 6M19 6.500a7.500 7.500 0 0 1 0 11"></path></svg></span></sc-if>
+                    <span style="flex:none;white-space:pre-line;text-align:right;line-height:24px;font-family:'Source Serif 4','Noto Sans TC',serif;font-size:12px;color:{{p.b.color}}">{{p.b.tag}}</span>
+                  </span>
+                  <span style="display:flex;gap:8px;font-family:'Source Serif 4','Noto Sans TC',serif;font-size:12px;line-height:17px;color:#929292"><span>{{p.b.pos}}</span></span>
+                  <sc-if value="{{p.b.show}}" hint-placeholder-val="{{true}}"><span style="font-family:'Source Serif 4','Noto Sans TC',sans-serif;font-size:13px;line-height:19px;color:#d4d4d4">{{p.b.zh}}</span></sc-if>
+                  <sc-if value="{{p.b.masked}}" hint-placeholder-val="{{false}}"><span style="font-size:12px;color:#8a8a8a;border:1px dashed #555;padding:0 12px;line-height:20px">顯示中文</span></sc-if>
+                </button>
+              </sc-if>
+            </div>
+          </div>
+        </sc-for>
+        <sc-for list="{{g.rows}}" as="r" hint-placeholder-count="8">
+          <button onClick="{{r.reveal}}" style="width: calc(100% + 34px); margin: 0 -17px; box-sizing: border-box; min-height: 62px; display: flex; align-items: flex-start; gap: 10px; padding: 9px 20px 9px 23px; border-bottom: 1px solid {{g.line}}; background: {{g.body}}">
+            <span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px">
+              <span style="display:flex;flex-wrap:wrap;align-items:baseline;column-gap:9px;line-height:26px">
+                <span style="font-family:'Source Serif 4','Noto Sans TC',serif;font-size:18px;font-weight:400;overflow-wrap:anywhere">{{r.en}}</span>
+                <sc-if value="{{r.canSay}}" hint-placeholder-val="{{true}}"><span role="button" aria-label="發音" onClick="{{r.say}}" style="display:inline-flex;align-items:center;justify-content:center;width:34px;height:30px;margin:-2px 0 -2px -4px;color:#9dbdf0"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.500v5h4l5 4v-13l-5 4z"></path><path d="M16.500 9a4 4 0 0 1 0 6M19 6.500a7.500 7.500 0 0 1 0 11"></path></svg></span></sc-if>
+              </span>
+              <span style="display:flex;align-items:baseline;gap:9px;line-height:22px">
+                <sc-if value="{{r.pos}}" hint-placeholder-val="{{true}}"><span style="flex:none;font-family:'Source Serif 4','Noto Sans TC',serif;font-size:13px;color:#929292">{{r.pos}}</span></sc-if>
+                <sc-if value="{{r.show}}" hint-placeholder-val="{{true}}"><span style="flex:1;min-width:0;font-family:'Source Serif 4','Noto Sans TC',sans-serif;font-size:14px;color:#d4d4d4">{{r.zh}}</span></sc-if>
+                <sc-if value="{{r.masked}}" hint-placeholder-val="{{false}}"><span style="font-size:12px;color:#8a8a8a;border:1px dashed #555;padding:0 14px;line-height:20px">顯示中文</span></sc-if>
+              </span>
+              <sc-if value="{{r.hasExamples}}" hint-placeholder-val="{{false}}">
+                <span style="display:flex;flex-direction:column;gap:2px;padding-top:4px">
+                  <sc-for list="{{r.examples}}" as="x" hint-placeholder-count="2">
+                    <span style="display:flex;gap:8px;font-family:'Source Serif 4','Noto Sans TC',sans-serif;font-size:14px;line-height:21px;color:#c4c4c4"><span aria-hidden="true" style="flex:none;color:#929292">•</span><span style="flex:1;min-width:0">{{x}}</span></span>
+                  </sc-for>
+                </span>
+              </sc-if>
+            </span>
+            <span style="flex:none;white-space:pre-line;text-align:right;line-height:26px;font-family:'Source Serif 4','Noto Sans TC',serif;font-size:14px;color:{{r.color}}">{{r.tag}}</span>
+          </button>
+        </sc-for>
+        <sc-if value="{{g.hasMore}}" hint-placeholder-val="{{false}}">
+          <button onClick="{{g.more}}" style="width:calc(100% + 34px);margin:0 -17px;height:46px;text-align:center;font-size:13px;color:#9dbdf0;background:{{g.body}};border-bottom:1px solid #333">{{g.moreLabel}}</button>
+        </sc-if>
+      </sc-if>
+    </sc-for>
+    <sc-if value="{{empty}}" hint-placeholder-val="{{false}}">
+      <p style="margin:0;padding:48px 0;text-align:center;font-size:14px;color:#9a9a9a">{{emptyText}}</p>
+    </sc-if>
+  </main>
+  <nav style="flex:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));height:calc(66px + env(safe-area-inset-bottom, 0px));box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom, 0px);background:#1a1a1a;border-top:1px solid #3a3a3a">
+    <sc-for list="{{nav}}" as="n" hint-placeholder-count="5">
+      <button aria-current="{{n.current}}" onClick="{{n.pick}}" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;color:{{n.color}};font-size:11px;font-weight:{{n.weight}}">
+        <svg aria-hidden="true" width="24" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="{{n.d}}"></path></svg>
+        <sc-if value="{{n.is.theme}}" hint-placeholder-val="{{false}}"><span>主題</span></sc-if>
+        <sc-if value="{{n.is.root}}" hint-placeholder-val="{{false}}"><span>相同字根</span></sc-if>
+        <sc-if value="{{n.is.prefix}}" hint-placeholder-val="{{false}}"><span>相同字首</span></sc-if>
+        <sc-if value="{{n.is.spell}}" hint-placeholder-val="{{false}}"><span>拼字相近</span></sc-if>
+        <sc-if value="{{n.is.syn}}" hint-placeholder-val="{{false}}"><span>近義字</span></sc-if>
+        <sc-if value="{{n.is.lesson}}" hint-placeholder-val="{{false}}"><span>課次</span></sc-if>
+      </button>
+    </sc-for>
+  </nav>
+</div>
+</template>
+<script>
+// ===== 簡易畫面更新器（只改有變動的部分，輸入中文時不會被打斷） =====
+class DCLogic {
+  constructor(props) { this.props = props || {}; }
+  setState(next) { Object.assign(this.state, next); this.forceUpdate(); }
+  forceUpdate() { if (this.onUpdate) this.onUpdate(); }
+}
+function mount(tpl, host, app) {
+  const HOLE = /\{\{\s*([\w.]+)\s*\}\}/g;
+  const get = (scope, path) => path.split('.').reduce((o, k) => (o == null ? o : o[k]), scope);
+  const whole = (v) => v.match(/^\{\{\s*([\w.]+)\s*\}\}$/);
+  const fill = (s, scope) => s.replace(HOLE, (_, p) => { const v = get(scope, p); return v == null ? '' : String(v); });
+  const build = (node, scope, out) => {
+    if (node.nodeType === 3) { if (node.nodeValue.trim()) out.push({ text: fill(node.nodeValue, scope) }); return; }
+    if (node.nodeType !== 1) return;
+    const name = node.localName;
+    if (name === 'sc-if') { if (get(scope, whole(node.getAttribute('value'))[1])) node.childNodes.forEach((c) => build(c, scope, out)); return; }
+    if (name === 'sc-for') {
+      const list = get(scope, whole(node.getAttribute('list'))[1]) || [], as = node.getAttribute('as');
+      list.forEach((item) => { const inner = Object.create(scope); inner[as] = item; node.childNodes.forEach((c) => build(c, inner, out)); });
+      return;
+    }
+    const v = { name, ns: node.namespaceURI, attrs: {}, on: {}, ref: null, children: [] };
+    Array.from(node.attributes).forEach((a) => {
+      if (a.name.startsWith('hint-')) return;
+      const m = whole(a.value);
+      if (a.name === 'onclick') v.on.onclick = get(scope, m[1]);
+      else if (a.name === 'onchange') v.on.oninput = get(scope, m[1]);
+      else if (a.name === 'ref') v.ref = get(scope, m[1]);
+      else v.attrs[a.name] = fill(a.value, scope);
+    });
+    node.childNodes.forEach((c) => build(c, scope, v.children));
+    out.push(v);
+  };
+  const apply = (el, v) => {
+    Array.from(el.attributes).forEach((a) => { if (!(a.name in v.attrs)) el.removeAttribute(a.name); });
+    Object.keys(v.attrs).forEach((k) => {
+      if (k === 'value') { if (el.value !== v.attrs[k]) el.value = v.attrs[k]; return; }
+      if (el.getAttribute(k) !== v.attrs[k]) el.setAttribute(k, v.attrs[k]);
+    });
+    el.onclick = v.on.onclick || null;
+    el.oninput = v.on.oninput || null;
+    if (v.ref) v.ref(el);
+  };
+  const patch = (parent, list) => {
+    list.forEach((v, i) => {
+      let el = parent.childNodes[i];
+      const same = el && (v.text !== undefined ? el.nodeType === 3 : el.nodeType === 1 && el.localName === v.name && el.namespaceURI === v.ns);
+      if (!same) {
+        const made = v.text !== undefined ? document.createTextNode(v.text) : document.createElementNS(v.ns, v.name);
+        if (el) parent.replaceChild(made, el); else parent.appendChild(made);
+        el = made;
+      }
+      if (v.text !== undefined) { if (el.nodeValue !== v.text) el.nodeValue = v.text; return; }
+      apply(el, v);
+      patch(el, v.children);
+    });
+    while (parent.childNodes.length > list.length) parent.removeChild(parent.lastChild);
+  };
+  app.onUpdate = () => { const out = []; const scope = app.renderVals(); tpl.content.childNodes.forEach((c) => build(c, scope, out)); patch(host, out); };
+  app.onUpdate();
+}
+// ===== 讀取各分頁檔（統一 5 欄：列表、單字、詞性、中文、等級-課次或補充）=====
+const FILE_OF = { theme: 'words.txt', root: 'root.txt', prefix: 'prefix.txt', spell: 'spell.txt', syn: 'syn.txt', lesson: 'lesson.txt' };
+const PAGE_NAME = { theme: '主題', root: '相同字根', prefix: '相同字首', spell: '拼字相近', syn: '近義字', lesson: '課次' };
+function eachRow(text, file, errors, fn) {
+  text.replace(/^﻿/, '').split(/\r?\n/).forEach((raw, i) => {
+    if (!raw.trim() || raw.startsWith('#')) return;
+    const c = raw.split('\t').map((x) => x.trim());
+    const bad = (msg) => errors.push(file + ' 第 ' + (i + 1) + ' 行：' + msg);
+    if (c.length < 2 || !c[0] || !c[1]) return bad('每行至少要有「列表」和「單字」，欄位用 Tab 分隔 → ' + raw.slice(0, 30));
+    if (c.length > 5) return bad('最多 5 欄（列表、單字、詞性、中文、等級-課次或補充）→ ' + raw.slice(0, 30));
+    while (c.length < 5) c.push('');
+    fn(c, i + 1, bad);
+  });
+}
+function parseWords(text, errors, file) {
+  file = file || 'words.txt';
+  const themes = [], words = [], at = new Map(), tl = [];
+  eachRow(text, file, errors, (c, line, bad) => {
+    if (!c[2] || !c[3]) return bad('主題頁的每個單字都要有詞性和中文 → ' + c[1]);
+    const m = c[4].match(/^([345])-(\d{1,2})$/);
+    if (!m) return bad('第 5 欄要寫成像 3-05 的等級-課次 → ' + c[4]);
+    if (!at.has(c[0])) { at.set(c[0], themes.length); themes.push(c[0]); tl.push(line); }
+    words.push([c[1], c[2], c[3], Number(m[1]), Number(m[2]), at.get(c[0]), line]);
+  });
+  return { themes, words, themeLine: tl };
+}
+function parseGroups(text, file, errors) {
+  const groups = [];
+  eachRow(text, file, errors, (c, line, bad) => {
+    if (!groups.length || groups[groups.length - 1].t !== c[0]) groups.push({ t: c[0], i: [], heads: null, pairs: [], n: '', kw: '', line }); // 連續同名的行算同一組
+    const g = groups[groups.length - 1], w = c[1];
+    if (w === '@欄名') { if (c[2] && c[3]) g.heads = [c[2], c[3]]; else bad('@欄名 的第 3、4 欄是左右欄名'); return; }
+    if (w === '@說明') { g.n = c[3]; return; }
+    if (w === '@關鍵字') { g.kw = c[3]; return; }
+    if (w === '@備註') { g.i.push(['', c[3], '', '', []]); return; }
+    if (w === '@對照') { g.pairs.push({ p: [c[2], c[3]], line }); return; }
+    if (w.startsWith('@')) return bad('不認識的特殊列 ' + w + '（可用 @欄名 @說明 @關鍵字 @備註 @對照）');
+    if (/[一-鿿]/.test(w)) return bad('第 2 欄應該是英文單字 → ' + w.slice(0, 30));
+    g.i.push([w, c[3], c[2], '', c[4] && !/^([345]-\d{1,2}|補充)$/.test(c[4]) ? [c[4]] : [], line]); // 第 5 欄若是等級-課次或「補充」，只是來源標記（畫面由題庫帶入），不當例句
+  });
+  return groups;
+}
+function parseData(texts) {
+  const errors = [];
+  const V = parseWords(texts.theme || '', errors);
+  const L = parseWords(texts.lesson || '', errors, 'lesson.txt');
+  const E = {};
+  ['root', 'prefix', 'spell', 'syn'].forEach((v) => { E[v] = parseGroups(texts[v] || '', FILE_OF[v], errors); });
+  const index = Object.create(null);
+  V.words.forEach((w) => { const k = w[0].toLowerCase(); (index[k] = index[k] || []).push(w); });
+  Object.keys(E).forEach((view) => E[view].forEach((g) => {
+    g.i.forEach((it) => {
+      if (!it[0] || (it[1] && it[2])) return;
+      const found = findInBank(index, it[0]);
+      if (view !== 'syn' && found.length) {
+        const join = (n) => [...new Set(found.map((w) => w[n]))].join('&');
+        it[2] = it[2] || join(1); it[1] = it[1] || join(2);
+      } else if (!it[1]) errors.push(FILE_OF[view] + ' 第 ' + it[5] + ' 行：' + it[0] + ' 不在主題頁（words.txt），要自己填詞性和中文');
+    });
+    const have = g.i.map((it) => it[0]);
+    g.pairs.forEach((x) => x.p.forEach((en) => { if (en && !have.includes(en)) errors.push(FILE_OF[view] + ' 第 ' + x.line + ' 行：@對照 裡的 ' + en + ' 不在這一組的單字中'); }));
+    g.pairs = g.pairs.map((x) => x.p);
+  }));
+  if (!V.words.length) errors.push('words.txt 沒有讀到任何單字');
+  return { lessons: L.themes, lessonWords: L.words, themes: V.themes, words: V.words, themeLine: V.themeLine, root: E.root, prefix: E.prefix, spell: E.spell, syn: [{ h: '', g: E.syn }], errors };
+}
+function rgba(hex, percent) {
+  let h = String(hex || '').replace('#', '');
+  if (h.length === 3 || h.length === 4) h = h.split('').map((c) => c + c).join('');
+  const [r, g, b] = [0, 2, 4].map((i) => parseInt(h.slice(i, i + 2), 16) || 0);
+  const own = h.length === 8 ? parseInt(h.slice(6), 16) / 255 : 1; // 色盤自帶的透明度
+  const a = Math.round(own * Math.min(100, Math.max(0, Number(percent))) * 10) / 1000;
+  return 'rgba(' + r + ',' + g + ',' + b + ',' + a + ')';
+}
+const COLORS = {"標題底色": "#282a2ebf", "標題底色不透明度": 100, "標題文字顏色": "#f2f2f2", "序號顏色": "#a0a0a0", "內容底色": "#282a2e80", "內容底色不透明度": 100, "分隔線顏色": "#333333", "分隔線不透明度": 100}; // 展開列表顏色
+// 把解釋與搭配補充分開，每個搭配各自一行
+function splitZh(en, zh) {
+  const parts = zh.split(/\s*-\s+(?=[A-Za-z])/);
+  if (parts.length > 1) {
+    const list = parts.slice(1).flatMap((p) => (p.includes('：') ? [p] : p.split(' / ')));
+    return { text: parts[0], list: list.map((x) => x.trim()) };
+  }
+  const m = zh.match(/^(.*?)[，；]常搭配\s*(.+?)。?$/);
+  if (m) return { text: m[1] + '。', list: m[2].split('、').map((x) => x.trim()) };
+  return { text: zh, list: [] };
+}
+// 對照排版
+// items: [{ en, hit, make() }]；任一邊符合搜尋就保留整列，讓對照不拆散
+function comparePairs(pairs, items) {
+  const left = items.slice();
+  const take = (en) => { const i = en ? left.findIndex((it) => it.en === en) : -1; return i < 0 ? null : left.splice(i, 1)[0]; };
+  const rows = pairs.map((r) => r.map(take));
+  left.forEach((it) => rows.push([it, null]));
+  const cell = (it) => (it ? { has: true, ...it.make() } : { has: false });
+  return rows.filter((r) => r.some((it) => it && it.hit)).map((r) => ({ a: cell(r[0]), b: cell(r[1]) }));
+}
+// 解釋統一成原題庫格式：分號改 &、刪節號用 …、斜線用半形、句尾不加句號
+const amp = (t) => t.replace(/\s*[；;]\s*/g, '&').replace(/\.{6}/g, '…').replace(/／/g, '/').replace(/。+$/, '');
+// 只有「多詞性」（詞性欄有 &）的字，中文裡的分號才換成 &；近義字等其他情況的分號維持原樣
+const ampIf = (multi) => (t) => (multi ? amp(t) : t.replace(/\.{6}/g, '…').replace(/／/g, '/').replace(/。+$/, ''));
+// 找出一個字（或寫法）在題庫裡的所有紀錄
+function findInBank(index, en) {
+  const key = en.toLowerCase();
+  if (index[key]) return index[key];
+  const parts = key.split(/\/| vs /); // harbor/harbour、conserve vs preserve
+  if (parts.length > 1) return parts.flatMap((x) => index[x] || []);
+  const phrase = key.match(/^(\S+) (?:with|to|of|as|at|on|up)$/); // comply with、consist of
+  if (phrase) return index[phrase[1]] || [];
+  return (key.endsWith('s') && index[key.slice(0, -1)]) || []; // ruins
+}
+// ===== 離線發音（用系統語音，不需網路；優先挑「離線」且品質高的英文語音）=====
+const TTS_OK = typeof speechSynthesis !== 'undefined' && typeof SpeechSynthesisUtterance !== 'undefined';
+const TTSK = 'vocab-app-tts';
+let TS = {};
+try { TS = JSON.parse(localStorage.getItem(TTSK)) || {}; } catch (e) {}
+if (TS.src === 'sys') TS.src = 'audio'; // 已移除發音設定，固定優先用預錄音檔
+const saveTts = () => { try { localStorage.setItem(TTSK, JSON.stringify(TS)); } catch (e) {} };
+const enVoices = () => { try { return TTS_OK ? speechSynthesis.getVoices().filter((v) => /^en([-_]|$)/i.test(v.lang)) : []; } catch (e) { return []; } };
+const GOOD_VOICE = /premium|enhanced|neural|natural|siri/i;
+const NOVELTY_VOICE = /^(albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|kathy|ralph|eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|eloquence)\b/i;
+const PREFER_VOICE = ['Ava', 'Zoe', 'Samantha', 'Allison', 'Evan', 'Nathan', 'Tom', 'Aaron', 'Nicky', 'Daniel', 'Karen', 'Moira', 'Google US English'];
+function voiceScore(v) {
+  let sc = 0;
+  const id = v.name + ' ' + v.voiceURI;
+  if (v.localService) sc += 1000;                       // 離線語音優先
+  if (GOOD_VOICE.test(id)) sc += 300;                   // 優質／加強版
+  if (/compact/i.test(id)) sc -= 100;                   // iOS 精簡版品質較差
+  if (NOVELTY_VOICE.test(v.name)) sc -= 3000;           // 特效／玩具聲音
+  if (/^en[-_]US/i.test(v.lang)) sc += 60; else if (/^en[-_]GB/i.test(v.lang)) sc += 30;
+  const i = PREFER_VOICE.findIndex((n) => v.name.indexOf(n) === 0);
+  if (i >= 0) sc += 40 - i;
+  return sc;
+}
+function chosenVoice() {
+  const vs = enVoices();
+  if (!vs.length) return null;
+  const saved = TS.uri && vs.find((v) => v.voiceURI === TS.uri);
+  return saved || vs.slice().sort((a, b) => voiceScore(b) - voiceScore(a))[0];
+}
+function cleanSpeech(en) {
+  return String(en || '').replace(/\(.*?\)/g, ' ').split('/')[0].replace(/\s+vs\s+/gi, ', ').replace(/\bsb\.?/gi, 'somebody').replace(/\bsth\.?/gi, 'something').replace(/…|\.{3,}/g, ' ').replace(/\s+/g, ' ').trim();
+}
+function speakSys(text) {
+  if (!TTS_OK) return;
+  const t = cleanSpeech(text);
+  if (!t) return;
+  try {
+    if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(t);
+    const v = chosenVoice();
+    if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'en-US';
+    u.rate = TS.rate || 0.9;
+    speechSynthesis.speak(u);
+  } catch (e) {}
+}
+// ----- 預錄音檔（Kokoro af_heart）：音檔放在 audio/ 資料夾，依單字查表播放；查不到才用系統語音 -----
+const AUD = { idx: null, loading: null, packs: {}, bufs: {}, ac: null, cur: null, tok: 0 };
+const audKey = (t) => cleanSpeech(t).toLowerCase();
+function audCtx() {
+  try {
+    if (!AUD.ac) {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return null;
+      AUD.ac = new AC();
+      try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) {}
+    }
+    if (AUD.ac.state !== 'running') AUD.ac.resume();
+    if (!AUD.unlocked) { const b = AUD.ac.createBuffer(1, 1, 22050), n = AUD.ac.createBufferSource(); n.buffer = b; n.connect(AUD.ac.destination); n.start(0); AUD.unlocked = true; }
+    return AUD.ac;
+  } catch (e) { return null; }
+}
+function audLoadIndex() {
+  if (!AUD.loading) AUD.loading = fetch('audio/index.json').then((r) => (r.ok ? r.json() : Promise.reject(r.status))).then((j) => { AUD.idx = j; return j; }).catch(() => { AUD.idx = {}; return AUD.idx; });
+  return AUD.loading;
+}
+function audPack(n) {
+  if (!AUD.packs[n]) AUD.packs[n] = fetch('audio/pack' + n + '.mp3').then((r) => (r.ok ? r.arrayBuffer() : Promise.reject(r.status))).catch((e) => { delete AUD.packs[n]; throw e; });
+  return AUD.packs[n];
+}
+function audStop() { try { if (AUD.cur) { AUD.cur.onended = null; AUD.cur.stop(); } } catch (e) {} AUD.cur = null; }
+async function audPlay(key, tok) {
+  const ac = AUD.ac;
+  if (!ac) return false;
+  let buf = AUD.bufs[key];
+  if (!buf) {
+    const hit = (AUD.idx || {})[key];
+    if (!hit) return false;
+    const bytes = (await audPack(hit[0])).slice(hit[1], hit[1] + hit[2]);
+    buf = await new Promise((ok, no) => { const p = ac.decodeAudioData(bytes, ok, no); if (p && p.catch) p.catch(no); });
+    AUD.bufs[key] = buf;
+  }
+  if (tok !== AUD.tok) return true;
+  audStop();
+  const src = ac.createBufferSource();
+  src.buffer = buf; src.connect(ac.destination); src.start(0);
+  AUD.cur = src;
+  return true;
+}
+function speak(text) {
+  const key = audKey(text);
+  if (!key) return;
+  const tok = ++AUD.tok;
+  if (TS.src !== 'sys') {
+    try { if (TTS_OK && (speechSynthesis.speaking || speechSynthesis.pending)) speechSynthesis.cancel(); } catch (e) {}
+    audStop();
+    if (audCtx()) {
+      // 索引已載入且沒有這個字 → 直接用系統語音（維持在點擊的同一個動作裡才會發聲）
+      if (AUD.idx && !AUD.idx[key]) return speakSys(text);
+      audLoadIndex().then(() => audPlay(key, tok)).then((ok) => { if (!ok && tok === AUD.tok) speakSys(text); }).catch(() => { if (tok === AUD.tok) speakSys(text); });
+      return;
+    }
+  }
+  speakSys(text);
+}
+// 同一組裡「由別的字加字尾變來的字」（mission → missionary），開啟隱藏時不顯示
+const VAR_SUF = ['s', 'es', 'ed', 'er', 'ers', 'ing', 'ly', 'ion', 'ation', 'ition', 'ive', 'ity', 'ment', 'ance', 'ence', 'ant', 'ent', 'ure', 'al', 'ary', 'ate', 'ful', 'less', 'ness', 'able', 'ible', 'ous', 'ic', 'ical', 'ize', 'ise', 'en', 'ist', 'or', 'ory', 'ial', 'ual', 'ancy', 'ency', 'ish', 'ism', 'ty'];
+function isVariantOf(b, a) {
+  b = (b || '').toLowerCase(); a = (a || '').toLowerCase();
+  if (!a || !b || b === a || b.length < a.length) return false;
+  const stems = [a];
+  if (a.endsWith('e')) stems.push(a.slice(0, -1));
+  if (a.endsWith('y')) stems.push(a.slice(0, -1) + 'i', a.slice(0, -1));
+  return stems.some((st) => st.length >= 3 && b.startsWith(st) && VAR_SUF.includes(b.slice(st.length)));
+}
+const STORE = 'vocab-app-view';
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    let saved = {};
+    try { saved = JSON.parse(localStorage.getItem(STORE)) || {}; } catch (e) {}
+    const view = saved.view || 'theme';
+    this.state = { noVar: !!saved.noVar, view, levels: saved.levels || { theme: 3 }, q: '', hide: !!saved.hide, open: (view === 'theme' || view === 'lesson') ? { [view + ':0']: true } : {}, limit: {}, shown: {}, showProblems: false };
+    this.data = null; this.failed = '';
+    this.setScroller = (el) => { this.el = el; };
+  }
+  setState(next) {
+    super.setState(next);
+    try { const s = this.state; localStorage.setItem(STORE, JSON.stringify({ view: s.view, levels: s.levels, hide: s.hide, noVar: s.noVar })); } catch (e) {}
+  }
+  setData(data) { this.data = data; this.failed = ''; this.index = null; this.forceUpdate(); }
+  top() { if (this.el) this.el.scrollTop = 0; }
+  renderVals() {
+    const s = this.state;
+    const V = this.data;
+    const pick = (key) => COLORS[key];
+    const mixed = (color, opacity) => rgba(pick(color), pick(opacity));
+    const colors = { 3: '#9dbdf0', 4: '#9fd0b4', 5: '#dcaa88' };
+    const pos = (p) => (p || '').trim(); // 與原題庫相同：n&v
+    const code = (lv, ls) => lv + '-' + String(ls).padStart(2, '0');
+    const q = s.q.trim().toLowerCase();
+    const hit = (en, zh) => !q || en.toLowerCase().includes(q) || zh.toLowerCase().includes(q);
+    const row = (key, en, p, zh, tag, color, line) => {
+      const visible = !s.hide || !!s.shown[key] || !en;
+      const parts = splitZh(en, zh);
+      return {
+        examples: parts.list.map(ampIf(false)), hasExamples: visible && parts.list.length > 0,
+        en, pos: pos(p), zh: ampIf(/&/.test(p || ''))(parts.text), tag, color, show: visible, masked: !visible,
+        canSay: !!en, say: (e) => { if (e && e.stopPropagation) e.stopPropagation(); speak(en); },
+        reveal: () => { if (s.hide) this.setState({ shown: { ...s.shown, [key]: !s.shown[key] } }); }
+      };
+    };
+    const group = (key, no, title, all, unit, extra) => {
+      const open = q ? s.open[key] !== false : !!s.open[key];
+      const limit = s.limit[key] || 60;
+      return {
+        no: String(no).padStart(2, '0'), title, count: all.length + ' ' + unit, open,
+        turn: open ? 'rotate(90deg)' : 'none',
+        bg: open ? mixed('標題底色', '標題底色不透明度') : 'transparent', edge: open ? mixed('分隔線顏色', '分隔線不透明度') : '#333333', accent: open ? pick('序號顏色') : '#a0a0a0',
+        fg: open ? pick('標題文字顏色') : '#f2f2f2', muted: open ? rgba(pick('標題文字顏色'), 75) : '#b4b4b4',
+        body: mixed('內容底色', '內容底色不透明度'), line: mixed('分隔線顏色', '分隔線不透明度'),
+        rows: open ? all.slice(0, limit).map((f) => f && f()) : [],
+        hasMore: open && all.length > limit,
+        moreLabel: '再顯示 60 字（尚有 ' + Math.max(0, all.length - limit) + '）',
+        more: () => this.setState({ limit: { ...s.limit, [key]: limit + 60 } }),
+        toggle: () => this.setState({ open: { ...s.open, [key]: !open } }),
+        heading: '', note: '', pairs: [], hasHeads: false, headA: '', headB: '', ...extra
+      };
+    };
+    const groups = [];
+    let scope = '', total = 0, hasAdd = false;
+    const level = s.levels[s.view] !== undefined ? s.levels[s.view] : (s.view === 'lesson' ? 3 : 0); // 課次頁預設 L3，其他頁預設 All
+    const levelOk = (lv) => !level || lv === level; // 搜尋也只在選取的級別內
+    if (V && (s.view === 'theme' || s.view === 'lesson')) {
+      const isL = s.view === 'lesson';
+      const titles = isL ? V.lessons : V.themes, srcWords = isL ? V.lessonWords : V.words;
+      const buckets = titles.map(() => []);
+      srcWords.forEach((w, i) => {
+        const [en, p, zh, lv, ls, t, wline] = w;
+        if (!levelOk(lv)) return;
+        if (!hit(en, zh)) return;
+        total++;
+        buckets[t].push({ f: () => row((isL ? 'l' : 'w') + i, en, p, zh, code(lv, ls), colors[lv], wline) });
+      });
+      buckets.forEach((b, t) => {
+        if (!b.length) return;
+        groups.push(group(s.view + ':' + t, t + 1, titles[t], b.map((x) => x.f), '字', {}));
+      });
+      scope = total + ' 字';
+    } else if (V) {
+      if (!this.index) {
+        this.index = Object.create(null); // 避免 constructor 這類單字撞到物件內建屬性
+        V.words.forEach((w) => { const k = w[0].toLowerCase(); (this.index[k] = this.index[k] || []).push(w); });
+      }
+      const sets = s.view === 'syn' ? V.syn : [{ h: '', g: V[s.view] }];
+      let no = 0;
+      const levelsOf = (en) => { const found = findInBank(this.index, en); return found.length ? found.map((w) => w[3]) : ['add']; };
+      const anyLevel = (en) => levelsOf(en).some(levelOk);
+      hasAdd = sets.some((set) => set.g.some((g) => g.i.some((it) => it[0] && levelsOf(it[0])[0] === 'add')));
+      sets.forEach((set, si) => {
+        let first = true;
+        set.g.forEach((g, gi) => {
+          no++;
+          const key = s.view + ':' + si + ':' + gi;
+          const titleHit = q && (g.kw || g.t).toLowerCase().includes(q);
+          const dropVar = s.noVar && s.view === 'spell';
+          const isDerived = (it) => dropVar && it[0] && g.i.some((o) => o !== it && o[0] && isVariantOf(it[0], o[0]));
+          const items = g.i.map((it, ii) => ({ it, ii })).filter((x) => !isDerived(x.it) && (titleHit || hit(x.it[0], x.it[1])) && (!x.it[0] || anyLevel(x.it[0])));
+          if (!items.some((x) => x.it[0] || !level)) return;
+          const toRow = (x) => {
+            const [en, zh, p, src] = x.it;
+            const found = findInBank(this.index, en);
+            // 同一個字在題庫有多筆時，內容完全相符的那筆優先，否則列出全部來源
+            const exact = found.filter((f) => f[1] === p && f[2] === zh);
+            const used = exact.length ? exact : found;
+            const w = used[0];
+            const tag = used.length ? [...new Set(used.map((f) => code(f[3], f[4])))].join('\n') : (en ? '補充' : '');
+            const made = row(key + ':' + x.ii, en, p || (w ? w[1] : ''), zh, tag, w ? colors[w[3]] : '#9a9a9a', x.it[5]);
+            if (x.it[4]) { made.examples = made.examples.concat(x.it[4]); made.hasExamples = made.show; }
+            return made;
+          };
+          const fs = items.map((x) => () => toRow(x));
+          const extra = { heading: first ? set.h : '', note: g.n || '' };
+          const spec = s.view === 'prefix' || s.view === 'root'; // 這兩頁用左右對照
+          const shownTitle = dropVar ? g.t.split(' / ').filter((tok) => !g.i.some((it) => it[0] && it[0].toLowerCase() === tok.trim().toLowerCase() && isDerived(it))).join(' / ') : g.t;
+          const made = group(key, no, shownTitle || g.t, spec ? items.map(() => null) : fs, '項', extra);
+          if (spec) {
+            made.rows = []; made.hasMore = false;
+            if (made.open) {
+              made.pairs = comparePairs(g.pairs, g.i.map((it, ii) => ({
+                en: it[0],
+                hit: items.some((x) => x.ii === ii),
+                make: () => { const r = toRow({ it, ii }); return { ...r, p1: r.en, p2: '', p3: '', dim: anyLevel(r.en) ? '1' : '0.4' }; }
+              })));
+              if (g.heads) { made.hasHeads = true; made.headA = g.heads[0]; made.headB = g.heads[1]; }
+            }
+          }
+          groups.push(made);
+          first = false;
+        });
+      });
+      scope = groups.length + ' 組';
+    }
+    const views = [
+      ['theme', '主題分類', 'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z'],
+      ['root', '字根系列', 'M7 18a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM19 18a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM19 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM7 18h8M15.500 6.500C9 9 13 14 14 18'],
+      ['prefix', '字首相近', 'M4 6h16M4 12h16M4 18h16'],
+      ['spell', '拼字相近', 'M20 8H4l5-5M4 16h16l-5 5'],
+      ['syn', '近義辨析', 'M15 12a6 6 0 1 1-12 0 6 6 0 0 1 12 0zM21 12a6 6 0 1 1-12 0 6 6 0 0 1 12 0z'],
+      ['lesson', '課次順序', 'M5 4h14v16H5zM9 4v16M12 9h4M12 13h4']
+    ];
+    return {
+      q: s.q, hide: s.hide, eyeLabel: s.hide ? '顯示中文' : '隱藏中文',
+      onSearch: (e) => { this.setState({ q: e.target.value, open: {}, limit: {} }); this.top(); },
+      toggleHide: () => this.setState({ hide: !s.hide, shown: {} }),
+      scope, groups, scroller: this.setScroller,
+      empty: !groups.length,
+      problem: V && V.errors.length ? '資料檔有 ' + V.errors.length + ' 個格式問題（點一下查看）' : (V && this.failed ? this.failed : ''),
+      showProblems: s.showProblems, problems: V ? V.errors.slice(0, 100) : [],
+      custom: !!OV[s.view], customMsg: '這一頁使用手機上的自訂題庫（' + PAGE_NAME[s.view] + '）', uploadMsg: this.upMsg || '', openUpload: () => openUpload(this), resetUpload: () => resetUpload(this),
+      isSpell: s.view === 'spell', noVarOn: !!s.noVar, toggleNoVar: () => this.setState({ noVar: !s.noVar, limit: {} }),
+      noVarStroke: '#e8e8e8',
+      toggleProblems: () => this.setState({ showProblems: !s.showProblems }),
+      ttsOpen: !!s.ttsOpen, showSys: TS.src === 'sys', ttsBg: s.ttsOpen ? '#2a2a2a' : '#171717',
+      toggleTts: () => this.setState({ ttsOpen: !s.ttsOpen }),
+      sources: [['預錄（Kokoro）', 'audio'], ['系統語音', 'sys']].map(([label, v]) => ({
+        label, line: (TS.src || 'audio') === v ? '#ffffff' : '#444', color: (TS.src || 'audio') === v ? '#ffffff' : '#9a9a9a',
+        pick: () => { TS.src = v; saveTts(); speak('vocabulary'); this.forceUpdate(); }
+      })),
+      rates: [['慢', 0.7], ['標準', 0.9], ['快', 1.1]].map(([label, v]) => ({
+        label, line: (TS.rate || 0.9) === v ? '#ffffff' : '#444', color: (TS.rate || 0.9) === v ? '#ffffff' : '#9a9a9a',
+        pick: () => { TS.rate = v; saveTts(); speak('vocabulary'); this.forceUpdate(); }
+      })),
+      voices: enVoices().sort((a, b) => voiceScore(b) - voiceScore(a)).map((v) => {
+        const on = chosenVoice() && chosenVoice().voiceURI === v.voiceURI;
+        return {
+          name: v.name + ' · ' + v.lang, color: on ? '#ffffff' : '#c4c4c4',
+          tag: (v.localService ? '離線' : '需網路') + (on ? ' ✓' : ''), tagColor: v.localService ? '#9fd0b4' : '#c9a66b',
+          pick: () => { TS.uri = v.voiceURI; saveTts(); speak('vocabulary'); this.forceUpdate(); }
+        };
+      }),
+      ttsNote: (() => {
+        if (TS.src !== 'sys') return '預錄音檔用 Kokoro（af_heart）合成，每支手機聽起來都一樣；音檔裡沒有的字（例如自己新增的）會改用系統語音。';
+        const vs = enVoices(), cur = chosenVoice();
+        if (!vs.length) return '還沒有讀到英文語音。請先在系統下載：iPhone 到「設定 > 輔助使用 > 語音內容 > 聲音 > 英文」；Android 到「設定 > 文字轉語音」。';
+        const tip = '標示「離線」的語音不需要網路。想要更自然的聲音：iPhone 到「設定 > 輔助使用 > 語音內容 > 聲音 > 英文」下載名稱有 Premium 或 Enhanced 的；Android 到「設定 > 文字轉語音」下載英文語音資料。';
+        return cur && !cur.localService ? '目前這個語音需要網路，離線時會讀不出來，建議改選標示「離線」的。' + tip : tip;
+      })(),
+      emptyText: !V ? (this.failed || '單字載入中…') : (!level ? '找不到符合的單字，換個英文或中文試試。' : (q ? '這個級別沒有符合的單字，切到 All 可搜尋全部。' : '這個篩選下沒有單字，換個級別試試。')),
+      levels: [['All', 0], ['L3', 3], ['L4', 4], ['L5', 5]].concat(hasAdd ? [['Add', 'add']] : []).map(([label, value]) => ({
+        label, on: level === value,
+        color: level === value ? '#ffffff' : '#9a9a9a',
+        line: level === value ? '#ffffff' : 'transparent',
+        pick: () => { this.setState({ levels: { ...s.levels, [s.view]: value }, limit: {} }); this.top(); }
+      })),
+      nav: views.map(([id, , d]) => ({
+        is: { [id]: true }, d, current: s.view === id ? 'page' : 'false',
+        color: s.view === id ? '#ffffff' : '#a6a6a6', weight: s.view === id ? '700' : '400',
+        pick: () => { this.setState({ view: id, q: '', open: (id === 'theme' || id === 'lesson') ? { [id + ':0']: true } : {}, limit: {}, shown: {} }); this.top(); }
+      }))
+    };
+  }
+}
+// ===== 啟動 =====
+const app = new Component({});
+let lastText = '';
+const OVK = 'vocab-app-override-v2';
+let OV = {};
+try { OV = JSON.parse(localStorage.getItem(OVK)) || {}; } catch (x) {}
+const hasOV = () => Object.keys(OV).length > 0;
+function saveOV() { try { if (hasOV()) localStorage.setItem(OVK, JSON.stringify(OV)); else localStorage.removeItem(OVK); return true; } catch (x) { return false; } }
+const rowCount = (t) => (t || '').split('\n').filter((l) => l.trim() && !l.startsWith('#')).length;
+let loaded = {};
+function openUpload(app) {
+  const view = app.state.view;
+  const inp = document.createElement('input');
+  inp.type = 'file'; inp.accept = '.txt,text/plain';
+  inp.onchange = async () => {
+    const f = (inp.files || [])[0];
+    if (!f) return;
+    const msgs = [];
+    const t = (await f.text()).replace(/^﻿/, '');
+    const lines = t.split(/\r?\n/).filter((l) => l.trim() && !l.startsWith('#'));
+    const ok = lines.filter((l) => l.split('\t').length >= 2).length;
+    const old = rowCount(loaded[view]);
+    if (!ok) msgs.push(f.name + '：讀不到任何一行（要用 Tab 分隔的 5 欄格式），沒有套用');
+    else if (old && ok < old * 0.7 && !confirm('這個檔案只有 ' + ok + ' 行，比目前「' + PAGE_NAME[view] + '」的 ' + old + ' 行少很多，確定要套用嗎？')) msgs.push('已取消');
+    else { OV = { ...OV, [view]: t }; if (!saveOV()) msgs.push('瀏覽器空間不足，重新整理後會還原'); }
+    app.upMsg = msgs.join('；');
+    lastText = '';
+    await load();
+    app.forceUpdate();
+  };
+  inp.click();
+}
+function resetUpload(app) { const v = app.state.view; delete OV[v]; saveOV(); app.upMsg = ''; lastText = ''; load().then(() => app.forceUpdate()); }
+async function load() {
+  try {
+    const get = async (f) => { const r = await fetch(f, { cache: 'no-cache' }); if (!r.ok) throw new Error(f + ' ' + r.status); return r.text(); };
+    const keys = Object.keys(FILE_OF);
+    const got = await Promise.all(keys.map((k) => (OV[k] ? OV[k] : get(FILE_OF[k]))));
+    const texts = {}; keys.forEach((k, i) => { texts[k] = got[i]; });
+    loaded = texts;
+    const sig = keys.map((k) => texts[k]).join('\u0000');
+    if (sig === lastText) return;
+    lastText = sig;
+    app.setData(parseData(texts));
+  } catch (err) {
+    if (!app.data) { app.failed = '讀不到單字檔，請確認 words.txt、lesson.txt、root.txt、prefix.txt、spell.txt、syn.txt 和 index.html 放在一起（' + err.message + '）'; app.forceUpdate(); }
+  }
+}
+mount(document.getElementById('tpl'), document.getElementById('app'), app);
+if (TTS_OK) { try { speechSynthesis.addEventListener('voiceschanged', () => app.forceUpdate()); } catch (e) {} }
+load();
+audLoadIndex();
+document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+</script>
+</body>
+</html>
