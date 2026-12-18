@@ -1,7 +1,7 @@
 // 離線快取：第一次連網開啟後，之後沒網路也能用
 // 一般檔案「先連網、失敗才用快取」（所以你更新檔案後重新整理就會看到新的）
 // 音檔「先用快取」（很大，下載過一次就不重抓）
-const CACHE = 'vocab-v1';
+const CACHE = 'vocab-v2';
 const CORE = ['./', 'index.html', 'words.txt', 'lesson.txt', 'root.txt', 'prefix.txt', 'spell.txt', 'syn.txt',
   'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'audio/index.json'];
 
