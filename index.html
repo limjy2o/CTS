@@ -422,7 +422,11 @@ function audEl() {
 }
 // 第一次點擊時，在「點擊的同一個動作裡」先讓播放器播一小段靜音把它解鎖；
 // 之後非同步載入音檔再換成真正的聲音，iOS 才會放行
+// 與背景音樂混音（iOS Safari 16.4+）：ambient 不會中斷其他 App 的音樂，但會遵守靜音鍵
+function audMix() { try { if (navigator.audioSession && navigator.audioSession.type !== 'ambient') navigator.audioSession.type = 'ambient'; } catch (e) {} }
+audMix();
 function audPrime() {
+  audMix();
   const a = audEl();
   if (AUD.primed) return a;
   AUD.primed = true;
